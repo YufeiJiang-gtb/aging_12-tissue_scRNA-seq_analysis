@@ -1,0 +1,7 @@
+GO_Term_A	GO_Term_B	Shared_Genes	Jaccard_Index
+aerobic electron transport chain	cellular response to metal ion	0	0
+aerobic electron transport chain	chaperone-mediated autophagy	0	0
+aerobic electron transport chain	regulation of mRNA splicing, via spliceosome	0	0
+cellular response to metal ion	chaperone-mediated autophagy	1	0.25
+cellular response to metal ion	regulation of mRNA splicing, via spliceosome	1	0.166666666666667
+chaperone-mediated autophagy	regulation of mRNA splicing, via spliceosome	1	0.2

@@ -1,0 +1,7 @@
+GO_Term_A	GO_Term_B	Shared_Genes	Jaccard_Index
+cognition	learning or memory	7	1
+cognition	positive regulation of cell projection organization	1	0.111111111111111
+cognition	regulation of organ growth	0	0
+learning or memory	positive regulation of cell projection organization	1	0.111111111111111
+learning or memory	regulation of organ growth	0	0
+positive regulation of cell projection organization	regulation of organ growth	0	0

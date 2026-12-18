@@ -1,0 +1,821 @@
+GO_Term_A	GO_Term_B	Shared_Genes	Jaccard_Index
+small molecule catabolic process	sprouting angiogenesis	0	0
+small molecule catabolic process	stem cell proliferation	0	0
+small molecule catabolic process	tRNA metabolic process	0	0
+small molecule catabolic process	tricarboxylic acid cycle	0	0
+small molecule catabolic process	vascular transport	2	0.0206185567010309
+response to nutrient	response to transforming growth factor beta	0	0
+response to nutrient	ribosome biogenesis	0	0
+response to nutrient	small molecule catabolic process	7	0.0648148148148148
+response to nutrient	sprouting angiogenesis	0	0
+response to nutrient	stem cell proliferation	0	0
+response to nutrient	tRNA metabolic process	0	0
+response to nutrient	tricarboxylic acid cycle	0	0
+response to nutrient	vascular transport	2	0.0526315789473684
+hormone metabolic process	iron-sulfur cluster assembly	0	0
+hormone metabolic process	learning or memory	3	0.036144578313253
+hormone metabolic process	mitochondrial gene expression	0	0
+hormone metabolic process	mitochondrial respirasome assembly	0	0
+hormone metabolic process	positive regulation of cell cycle	0	0
+hormone metabolic process	potassium ion transmembrane transport	1	0.0113636363636364
+hormone metabolic process	proteinogenic amino acid metabolic process	0	0
+hormone metabolic process	regulation of RNA stability	0	0
+hormone metabolic process	regulation of angiogenesis	1	0.00862068965517241
+hormone metabolic process	regulation of cell junction assembly	0	0
+hormone metabolic process	regulation of leukocyte migration	0	0
+hormone metabolic process	regulation of lipid metabolic process	14	0.1
+hormone metabolic process	regulation of mRNA metabolic process	0	0
+hormone metabolic process	regulation of synapse organization	1	0.0103092783505155
+hormone metabolic process	response to endoplasmic reticulum stress	0	0
+hormone metabolic process	response to nutrient	1	0.0117647058823529
+hormone metabolic process	response to transforming growth factor beta	4	0.0300751879699248
+hormone metabolic process	ribosome biogenesis	0	0
+hormone metabolic process	small molecule catabolic process	7	0.0507246376811594
+hormone metabolic process	sprouting angiogenesis	0	0
+hormone metabolic process	stem cell proliferation	1	0.0101010101010101
+hormone metabolic process	tRNA metabolic process	0	0
+hormone metabolic process	tricarboxylic acid cycle	0	0
+hormone metabolic process	vascular transport	1	0.0144927536231884
+aerobic respiration	antigen receptor-mediated signaling pathway	1	0.00699300699300699
+aerobic respiration	artery development	0	0
+aerobic respiration	cell fate specification	0	0
+aerobic respiration	cell-matrix adhesion	0	0
+aerobic respiration	cytoplasmic translation	0	0
+aerobic respiration	dendrite development	0	0
+aerobic respiration	epithelial tube morphogenesis	0	0
+aerobic respiration	establishment of organelle localization	0	0
+aerobic respiration	extracellular matrix organization	1	0.00568181818181818
+aerobic respiration	fat cell differentiation	0	0
+aerobic respiration	gamma-delta T cell differentiation	0	0
+aerobic respiration	hematopoietic or lymphoid organ development	0	0
+aerobic respiration	hormone metabolic process	0	0
+aerobic respiration	iron-sulfur cluster assembly	2	0.0222222222222222
+aerobic respiration	learning or memory	0	0
+aerobic respiration	mitochondrial gene expression	2	0.0125786163522013
+aerobic respiration	mitochondrial respirasome assembly	23	0.227722772277228
+aerobic respiration	positive regulation of cell cycle	0	0
+aerobic respiration	potassium ion transmembrane transport	0	0
+aerobic respiration	proteinogenic amino acid metabolic process	0	0
+aerobic respiration	regulation of RNA stability	0	0
+aerobic respiration	regulation of angiogenesis	0	0
+aerobic respiration	regulation of cell junction assembly	0	0
+aerobic respiration	regulation of leukocyte migration	0	0
+aerobic respiration	regulation of lipid metabolic process	3	0.0177514792899408
+aerobic respiration	regulation of mRNA metabolic process	0	0
+aerobic respiration	regulation of synapse organization	0	0
+aerobic respiration	response to endoplasmic reticulum stress	0	0
+aerobic respiration	response to nutrient	1	0.00970873786407767
+aerobic respiration	response to transforming growth factor beta	0	0
+aerobic respiration	ribosome biogenesis	1	0.00392156862745098
+aerobic respiration	small molecule catabolic process	0	0
+aerobic respiration	sprouting angiogenesis	0	0
+aerobic respiration	stem cell proliferation	0	0
+aerobic respiration	tRNA metabolic process	0	0
+aerobic respiration	tricarboxylic acid cycle	16	0.210526315789474
+aerobic respiration	vascular transport	0	0
+mitochondrial respirasome assembly	positive regulation of cell cycle	0	0
+mitochondrial respirasome assembly	potassium ion transmembrane transport	0	0
+mitochondrial respirasome assembly	proteinogenic amino acid metabolic process	0	0
+mitochondrial respirasome assembly	regulation of RNA stability	0	0
+mitochondrial respirasome assembly	regulation of angiogenesis	0	0
+mitochondrial respirasome assembly	regulation of cell junction assembly	0	0
+mitochondrial respirasome assembly	regulation of leukocyte migration	0	0
+mitochondrial respirasome assembly	regulation of lipid metabolic process	0	0
+mitochondrial respirasome assembly	regulation of mRNA metabolic process	0	0
+mitochondrial respirasome assembly	regulation of synapse organization	0	0
+mitochondrial respirasome assembly	response to endoplasmic reticulum stress	0	0
+mitochondrial respirasome assembly	response to nutrient	0	0
+mitochondrial respirasome assembly	response to transforming growth factor beta	0	0
+mitochondrial respirasome assembly	ribosome biogenesis	0	0
+mitochondrial respirasome assembly	small molecule catabolic process	0	0
+mitochondrial respirasome assembly	sprouting angiogenesis	0	0
+mitochondrial respirasome assembly	stem cell proliferation	0	0
+mitochondrial respirasome assembly	tRNA metabolic process	0	0
+mitochondrial respirasome assembly	tricarboxylic acid cycle	1	0.0158730158730159
+mitochondrial respirasome assembly	vascular transport	0	0
+mitochondrial gene expression	mitochondrial respirasome assembly	3	0.0230769230769231
+mitochondrial gene expression	positive regulation of cell cycle	0	0
+mitochondrial gene expression	potassium ion transmembrane transport	0	0
+mitochondrial gene expression	proteinogenic amino acid metabolic process	0	0
+mitochondrial gene expression	regulation of RNA stability	3	0.025
+mitochondrial gene expression	regulation of angiogenesis	0	0
+mitochondrial gene expression	regulation of cell junction assembly	0	0
+mitochondrial gene expression	regulation of leukocyte migration	0	0
+mitochondrial gene expression	regulation of lipid metabolic process	0	0
+mitochondrial gene expression	regulation of mRNA metabolic process	6	0.031413612565445
+mitochondrial gene expression	regulation of synapse organization	0	0
+mitochondrial gene expression	response to endoplasmic reticulum stress	0	0
+mitochondrial gene expression	response to nutrient	0	0
+mitochondrial gene expression	response to transforming growth factor beta	0	0
+mitochondrial gene expression	ribosome biogenesis	5	0.0192307692307692
+mitochondrial gene expression	small molecule catabolic process	0	0
+mitochondrial gene expression	sprouting angiogenesis	0	0
+mitochondrial gene expression	stem cell proliferation	0	0
+mitochondrial gene expression	tRNA metabolic process	10	0.0675675675675676
+mitochondrial gene expression	tricarboxylic acid cycle	0	0
+mitochondrial gene expression	vascular transport	0	0
+tricarboxylic acid cycle	vascular transport	0	0
+iron-sulfur cluster assembly	learning or memory	0	0
+iron-sulfur cluster assembly	mitochondrial gene expression	0	0
+iron-sulfur cluster assembly	mitochondrial respirasome assembly	1	0.0158730158730159
+iron-sulfur cluster assembly	positive regulation of cell cycle	0	0
+iron-sulfur cluster assembly	potassium ion transmembrane transport	0	0
+iron-sulfur cluster assembly	proteinogenic amino acid metabolic process	0	0
+iron-sulfur cluster assembly	regulation of RNA stability	0	0
+iron-sulfur cluster assembly	regulation of angiogenesis	0	0
+iron-sulfur cluster assembly	regulation of cell junction assembly	0	0
+iron-sulfur cluster assembly	regulation of leukocyte migration	0	0
+iron-sulfur cluster assembly	regulation of lipid metabolic process	0	0
+iron-sulfur cluster assembly	regulation of mRNA metabolic process	0	0
+iron-sulfur cluster assembly	regulation of synapse organization	0	0
+iron-sulfur cluster assembly	response to endoplasmic reticulum stress	0	0
+iron-sulfur cluster assembly	response to nutrient	0	0
+iron-sulfur cluster assembly	response to transforming growth factor beta	0	0
+iron-sulfur cluster assembly	ribosome biogenesis	0	0
+iron-sulfur cluster assembly	small molecule catabolic process	0	0
+iron-sulfur cluster assembly	sprouting angiogenesis	0	0
+iron-sulfur cluster assembly	stem cell proliferation	0	0
+iron-sulfur cluster assembly	tRNA metabolic process	0	0
+iron-sulfur cluster assembly	tricarboxylic acid cycle	0	0
+iron-sulfur cluster assembly	vascular transport	0	0
+extracellular matrix organization	fat cell differentiation	3	0.0196078431372549
+extracellular matrix organization	gamma-delta T cell differentiation	0	0
+extracellular matrix organization	hematopoietic or lymphoid organ development	0	0
+extracellular matrix organization	hormone metabolic process	3	0.0192307692307692
+extracellular matrix organization	iron-sulfur cluster assembly	0	0
+extracellular matrix organization	learning or memory	0	0
+extracellular matrix organization	mitochondrial gene expression	0	0
+extracellular matrix organization	mitochondrial respirasome assembly	0	0
+extracellular matrix organization	positive regulation of cell cycle	6	0.04
+extracellular matrix organization	potassium ion transmembrane transport	1	0.00763358778625954
+extracellular matrix organization	proteinogenic amino acid metabolic process	0	0
+extracellular matrix organization	regulation of RNA stability	0	0
+extracellular matrix organization	regulation of angiogenesis	7	0.0457516339869281
+extracellular matrix organization	regulation of cell junction assembly	7	0.0366492146596859
+extracellular matrix organization	regulation of leukocyte migration	3	0.0234375
+extracellular matrix organization	regulation of lipid metabolic process	5	0.0260416666666667
+extracellular matrix organization	regulation of mRNA metabolic process	1	0.00471698113207547
+extracellular matrix organization	regulation of synapse organization	1	0.00714285714285714
+extracellular matrix organization	response to endoplasmic reticulum stress	5	0.0335570469798658
+extracellular matrix organization	response to nutrient	2	0.015748031496063
+extracellular matrix organization	response to transforming growth factor beta	17	0.104294478527607
+extracellular matrix organization	ribosome biogenesis	0	0
+extracellular matrix organization	small molecule catabolic process	0	0
+extracellular matrix organization	sprouting angiogenesis	5	0.034965034965035
+extracellular matrix organization	stem cell proliferation	4	0.0287769784172662
+extracellular matrix organization	tRNA metabolic process	0	0
+extracellular matrix organization	tricarboxylic acid cycle	0	0
+extracellular matrix organization	vascular transport	0	0
+response to transforming growth factor beta	ribosome biogenesis	0	0
+response to transforming growth factor beta	small molecule catabolic process	0	0
+response to transforming growth factor beta	sprouting angiogenesis	5	0.0413223140495868
+response to transforming growth factor beta	stem cell proliferation	9	0.0803571428571429
+response to transforming growth factor beta	tRNA metabolic process	0	0
+response to transforming growth factor beta	tricarboxylic acid cycle	0	0
+response to transforming growth factor beta	vascular transport	1	0.0111111111111111
+cell-matrix adhesion	cytoplasmic translation	0	0
+cell-matrix adhesion	dendrite development	0	0
+cell-matrix adhesion	epithelial tube morphogenesis	10	0.0645161290322581
+cell-matrix adhesion	establishment of organelle localization	1	0.00662251655629139
+cell-matrix adhesion	extracellular matrix organization	11	0.0679012345679012
+cell-matrix adhesion	fat cell differentiation	4	0.032520325203252
+cell-matrix adhesion	gamma-delta T cell differentiation	0	0
+cell-matrix adhesion	hematopoietic or lymphoid organ development	0	0
+cell-matrix adhesion	hormone metabolic process	1	0.00775193798449612
+cell-matrix adhesion	iron-sulfur cluster assembly	0	0
+cell-matrix adhesion	learning or memory	0	0
+cell-matrix adhesion	mitochondrial gene expression	0	0
+cell-matrix adhesion	mitochondrial respirasome assembly	0	0
+cell-matrix adhesion	positive regulation of cell cycle	3	0.0241935483870968
+cell-matrix adhesion	potassium ion transmembrane transport	0	0
+cell-matrix adhesion	proteinogenic amino acid metabolic process	0	0
+cell-matrix adhesion	regulation of RNA stability	1	0.00917431192660551
+cell-matrix adhesion	regulation of angiogenesis	9	0.0737704918032787
+cell-matrix adhesion	regulation of cell junction assembly	21	0.141891891891892
+cell-matrix adhesion	regulation of leukocyte migration	3	0.0303030303030303
+cell-matrix adhesion	regulation of lipid metabolic process	2	0.0120481927710843
+cell-matrix adhesion	regulation of mRNA metabolic process	1	0.00546448087431694
+cell-matrix adhesion	regulation of synapse organization	1	0.00900900900900901
+cell-matrix adhesion	response to endoplasmic reticulum stress	3	0.0245901639344262
+cell-matrix adhesion	response to nutrient	1	0.0101010101010101
+cell-matrix adhesion	response to transforming growth factor beta	12	0.0863309352517986
+cell-matrix adhesion	ribosome biogenesis	0	0
+cell-matrix adhesion	small molecule catabolic process	0	0
+cell-matrix adhesion	sprouting angiogenesis	6	0.0530973451327434
+cell-matrix adhesion	stem cell proliferation	4	0.0363636363636364
+cell-matrix adhesion	tRNA metabolic process	0	0
+cell-matrix adhesion	tricarboxylic acid cycle	0	0
+cell-matrix adhesion	vascular transport	2	0.024390243902439
+artery development	cell fate specification	0	0
+artery development	cell-matrix adhesion	7	0.07
+artery development	cytoplasmic translation	0	0
+artery development	dendrite development	0	0
+artery development	epithelial tube morphogenesis	15	0.132743362831858
+artery development	establishment of organelle localization	2	0.0176991150442478
+artery development	extracellular matrix organization	5	0.0381679389312977
+artery development	fat cell differentiation	2	0.0227272727272727
+artery development	gamma-delta T cell differentiation	1	0.0222222222222222
+artery development	hematopoietic or lymphoid organ development	0	0
+artery development	hormone metabolic process	1	0.0108695652173913
+artery development	iron-sulfur cluster assembly	0	0
+artery development	learning or memory	0	0
+artery development	mitochondrial gene expression	0	0
+artery development	mitochondrial respirasome assembly	0	0
+artery development	positive regulation of cell cycle	1	0.0112359550561798
+artery development	potassium ion transmembrane transport	1	0.0153846153846154
+artery development	proteinogenic amino acid metabolic process	0	0
+artery development	regulation of RNA stability	1	0.0138888888888889
+artery development	regulation of angiogenesis	5	0.0561797752808989
+artery development	regulation of cell junction assembly	6	0.0476190476190476
+artery development	regulation of leukocyte migration	1	0.015625
+artery development	regulation of lipid metabolic process	3	0.0234375
+artery development	regulation of mRNA metabolic process	1	0.00684931506849315
+artery development	regulation of synapse organization	0	0
+artery development	response to endoplasmic reticulum stress	0	0
+artery development	response to nutrient	0	0
+artery development	response to transforming growth factor beta	9	0.0857142857142857
+artery development	ribosome biogenesis	0	0
+artery development	small molecule catabolic process	1	0.00826446280991736
+artery development	sprouting angiogenesis	6	0.0789473684210526
+artery development	stem cell proliferation	5	0.0694444444444444
+artery development	tRNA metabolic process	0	0
+artery development	tricarboxylic acid cycle	0	0
+artery development	vascular transport	2	0.0444444444444444
+epithelial tube morphogenesis	establishment of organelle localization	4	0.0236686390532544
+epithelial tube morphogenesis	extracellular matrix organization	13	0.0718232044198895
+epithelial tube morphogenesis	fat cell differentiation	2	0.0136986301369863
+epithelial tube morphogenesis	gamma-delta T cell differentiation	1	0.00970873786407767
+epithelial tube morphogenesis	hematopoietic or lymphoid organ development	1	0.00900900900900901
+epithelial tube morphogenesis	hormone metabolic process	4	0.0272108843537415
+epithelial tube morphogenesis	iron-sulfur cluster assembly	0	0
+epithelial tube morphogenesis	learning or memory	0	0
+epithelial tube morphogenesis	mitochondrial gene expression	0	0
+epithelial tube morphogenesis	mitochondrial respirasome assembly	0	0
+epithelial tube morphogenesis	positive regulation of cell cycle	12	0.0882352941176471
+epithelial tube morphogenesis	potassium ion transmembrane transport	1	0.00813008130081301
+epithelial tube morphogenesis	proteinogenic amino acid metabolic process	1	0.00735294117647059
+epithelial tube morphogenesis	regulation of RNA stability	2	0.0155038759689922
+epithelial tube morphogenesis	regulation of angiogenesis	10	0.0704225352112676
+epithelial tube morphogenesis	regulation of cell junction assembly	15	0.0857142857142857
+epithelial tube morphogenesis	regulation of leukocyte migration	1	0.00819672131147541
+epithelial tube morphogenesis	regulation of lipid metabolic process	2	0.0106951871657754
+epithelial tube morphogenesis	regulation of mRNA metabolic process	2	0.00985221674876847
+epithelial tube morphogenesis	regulation of synapse organization	1	0.00757575757575758
+epithelial tube morphogenesis	response to endoplasmic reticulum stress	1	0.00689655172413793
+epithelial tube morphogenesis	response to nutrient	0	0
+epithelial tube morphogenesis	response to transforming growth factor beta	12	0.075
+epithelial tube morphogenesis	ribosome biogenesis	0	0
+epithelial tube morphogenesis	small molecule catabolic process	0	0
+epithelial tube morphogenesis	sprouting angiogenesis	12	0.09375
+epithelial tube morphogenesis	stem cell proliferation	14	0.115702479338843
+epithelial tube morphogenesis	tRNA metabolic process	0	0
+epithelial tube morphogenesis	tricarboxylic acid cycle	0	0
+epithelial tube morphogenesis	vascular transport	1	0.00961538461538462
+actin filament organization	aerobic respiration	0	0
+actin filament organization	antigen receptor-mediated signaling pathway	0	0
+actin filament organization	artery development	2	0.018018018018018
+actin filament organization	cell fate specification	0	0
+actin filament organization	cell-matrix adhesion	10	0.0714285714285714
+actin filament organization	cytoplasmic translation	1	0.00555555555555556
+actin filament organization	dendrite development	1	0.00970873786407767
+actin filament organization	epithelial tube morphogenesis	10	0.062111801242236
+actin filament organization	establishment of organelle localization	7	0.0463576158940397
+actin filament organization	extracellular matrix organization	3	0.0170454545454545
+actin filament organization	fat cell differentiation	0	0
+actin filament organization	gamma-delta T cell differentiation	0	0
+actin filament organization	hematopoietic or lymphoid organ development	0	0
+actin filament organization	hormone metabolic process	0	0
+actin filament organization	iron-sulfur cluster assembly	0	0
+actin filament organization	learning or memory	0	0
+actin filament organization	mitochondrial gene expression	0	0
+actin filament organization	mitochondrial respirasome assembly	0	0
+actin filament organization	positive regulation of cell cycle	3	0.0230769230769231
+actin filament organization	potassium ion transmembrane transport	0	0
+actin filament organization	proteinogenic amino acid metabolic process	0	0
+actin filament organization	regulation of RNA stability	1	0.00869565217391304
+actin filament organization	regulation of angiogenesis	5	0.0378787878787879
+actin filament organization	regulation of cell junction assembly	11	0.0670731707317073
+actin filament organization	regulation of leukocyte migration	1	0.00934579439252336
+actin filament organization	regulation of lipid metabolic process	2	0.0116279069767442
+actin filament organization	regulation of mRNA metabolic process	1	0.00529100529100529
+actin filament organization	regulation of synapse organization	1	0.00854700854700855
+actin filament organization	response to endoplasmic reticulum stress	4	0.031496062992126
+actin filament organization	response to nutrient	0	0
+actin filament organization	response to transforming growth factor beta	4	0.0261437908496732
+actin filament organization	ribosome biogenesis	0	0
+actin filament organization	small molecule catabolic process	0	0
+actin filament organization	sprouting angiogenesis	4	0.0330578512396694
+actin filament organization	stem cell proliferation	1	0.00840336134453781
+actin filament organization	tRNA metabolic process	0	0
+actin filament organization	tricarboxylic acid cycle	0	0
+actin filament organization	vascular transport	0	0
+regulation of lipid metabolic process	regulation of mRNA metabolic process	1	0.00483091787439614
+regulation of lipid metabolic process	regulation of synapse organization	0	0
+regulation of lipid metabolic process	response to endoplasmic reticulum stress	2	0.0136054421768707
+regulation of lipid metabolic process	response to nutrient	3	0.0247933884297521
+regulation of lipid metabolic process	response to transforming growth factor beta	8	0.0479041916167665
+regulation of lipid metabolic process	ribosome biogenesis	0	0
+regulation of lipid metabolic process	small molecule catabolic process	10	0.0578034682080925
+regulation of lipid metabolic process	sprouting angiogenesis	2	0.0141843971631206
+regulation of lipid metabolic process	stem cell proliferation	1	0.0072992700729927
+regulation of lipid metabolic process	tRNA metabolic process	0	0
+regulation of lipid metabolic process	tricarboxylic acid cycle	1	0.00900900900900901
+regulation of lipid metabolic process	vascular transport	2	0.0188679245283019
+regulation of cell junction assembly	regulation of leukocyte migration	4	0.032520325203252
+regulation of cell junction assembly	regulation of lipid metabolic process	3	0.0157894736842105
+regulation of cell junction assembly	regulation of mRNA metabolic process	3	0.0145631067961165
+regulation of cell junction assembly	regulation of synapse organization	19	0.161016949152542
+regulation of cell junction assembly	response to endoplasmic reticulum stress	4	0.0273972602739726
+regulation of cell junction assembly	response to nutrient	0	0
+regulation of cell junction assembly	response to transforming growth factor beta	7	0.0414201183431953
+regulation of cell junction assembly	ribosome biogenesis	0	0
+regulation of cell junction assembly	small molecule catabolic process	0	0
+regulation of cell junction assembly	sprouting angiogenesis	7	0.0510948905109489
+regulation of cell junction assembly	stem cell proliferation	5	0.0373134328358209
+regulation of cell junction assembly	tRNA metabolic process	0	0
+regulation of cell junction assembly	tricarboxylic acid cycle	0	0
+regulation of cell junction assembly	vascular transport	2	0.0186915887850467
+response to endoplasmic reticulum stress	response to nutrient	0	0
+response to endoplasmic reticulum stress	response to transforming growth factor beta	4	0.03125
+response to endoplasmic reticulum stress	ribosome biogenesis	1	0.00431034482758621
+response to endoplasmic reticulum stress	small molecule catabolic process	0	0
+response to endoplasmic reticulum stress	sprouting angiogenesis	2	0.0204081632653061
+response to endoplasmic reticulum stress	stem cell proliferation	0	0
+response to endoplasmic reticulum stress	tRNA metabolic process	0	0
+response to endoplasmic reticulum stress	tricarboxylic acid cycle	0	0
+response to endoplasmic reticulum stress	vascular transport	0	0
+sprouting angiogenesis	stem cell proliferation	2	0.0229885057471264
+sprouting angiogenesis	tRNA metabolic process	0	0
+sprouting angiogenesis	tricarboxylic acid cycle	0	0
+sprouting angiogenesis	vascular transport	1	0.0172413793103448
+positive regulation of cell cycle	potassium ion transmembrane transport	0	0
+positive regulation of cell cycle	proteinogenic amino acid metabolic process	0	0
+positive regulation of cell cycle	regulation of RNA stability	2	0.021978021978022
+positive regulation of cell cycle	regulation of angiogenesis	3	0.027027027027027
+positive regulation of cell cycle	regulation of cell junction assembly	5	0.0340136054421769
+positive regulation of cell cycle	regulation of leukocyte migration	1	0.0119047619047619
+positive regulation of cell cycle	regulation of lipid metabolic process	1	0.00666666666666667
+positive regulation of cell cycle	regulation of mRNA metabolic process	2	0.0121212121212121
+positive regulation of cell cycle	regulation of synapse organization	0	0
+positive regulation of cell cycle	response to endoplasmic reticulum stress	9	0.0909090909090909
+positive regulation of cell cycle	response to nutrient	0	0
+positive regulation of cell cycle	response to transforming growth factor beta	5	0.0387596899224806
+positive regulation of cell cycle	ribosome biogenesis	1	0.00427350427350427
+positive regulation of cell cycle	small molecule catabolic process	0	0
+positive regulation of cell cycle	sprouting angiogenesis	3	0.0303030303030303
+positive regulation of cell cycle	stem cell proliferation	8	0.0898876404494382
+positive regulation of cell cycle	tRNA metabolic process	0	0
+positive regulation of cell cycle	tricarboxylic acid cycle	0	0
+positive regulation of cell cycle	vascular transport	0	0
+stem cell proliferation	tRNA metabolic process	0	0
+stem cell proliferation	tricarboxylic acid cycle	0	0
+stem cell proliferation	vascular transport	1	0.0188679245283019
+establishment of organelle localization	extracellular matrix organization	2	0.0111731843575419
+establishment of organelle localization	fat cell differentiation	0	0
+establishment of organelle localization	gamma-delta T cell differentiation	0	0
+establishment of organelle localization	hematopoietic or lymphoid organ development	0	0
+establishment of organelle localization	hormone metabolic process	0	0
+establishment of organelle localization	iron-sulfur cluster assembly	0	0
+establishment of organelle localization	learning or memory	0	0
+establishment of organelle localization	mitochondrial gene expression	0	0
+establishment of organelle localization	mitochondrial respirasome assembly	0	0
+establishment of organelle localization	positive regulation of cell cycle	10	0.08
+establishment of organelle localization	potassium ion transmembrane transport	0	0
+establishment of organelle localization	proteinogenic amino acid metabolic process	0	0
+establishment of organelle localization	regulation of RNA stability	2	0.0172413793103448
+establishment of organelle localization	regulation of angiogenesis	1	0.0072463768115942
+establishment of organelle localization	regulation of cell junction assembly	1	0.00568181818181818
+establishment of organelle localization	regulation of leukocyte migration	0	0
+establishment of organelle localization	regulation of lipid metabolic process	1	0.00571428571428571
+establishment of organelle localization	regulation of mRNA metabolic process	2	0.0105263157894737
+establishment of organelle localization	regulation of synapse organization	0	0
+establishment of organelle localization	response to endoplasmic reticulum stress	2	0.0152671755725191
+establishment of organelle localization	response to nutrient	0	0
+establishment of organelle localization	response to transforming growth factor beta	0	0
+establishment of organelle localization	ribosome biogenesis	7	0.0276679841897233
+establishment of organelle localization	small molecule catabolic process	0	0
+establishment of organelle localization	sprouting angiogenesis	0	0
+establishment of organelle localization	stem cell proliferation	3	0.0252100840336134
+establishment of organelle localization	tRNA metabolic process	0	0
+establishment of organelle localization	tricarboxylic acid cycle	0	0
+establishment of organelle localization	vascular transport	0	0
+regulation of mRNA metabolic process	regulation of synapse organization	0	0
+regulation of mRNA metabolic process	response to endoplasmic reticulum stress	1	0.00609756097560976
+regulation of mRNA metabolic process	response to nutrient	1	0.00719424460431655
+regulation of mRNA metabolic process	response to transforming growth factor beta	2	0.0105820105820106
+regulation of mRNA metabolic process	ribosome biogenesis	9	0.0318021201413428
+regulation of mRNA metabolic process	small molecule catabolic process	0	0
+regulation of mRNA metabolic process	sprouting angiogenesis	1	0.00632911392405063
+regulation of mRNA metabolic process	stem cell proliferation	3	0.0198675496688742
+regulation of mRNA metabolic process	tRNA metabolic process	0	0
+regulation of mRNA metabolic process	tricarboxylic acid cycle	0	0
+regulation of mRNA metabolic process	vascular transport	0	0
+regulation of RNA stability	regulation of angiogenesis	2	0.0210526315789474
+regulation of RNA stability	regulation of cell junction assembly	3	0.0227272727272727
+regulation of RNA stability	regulation of leukocyte migration	1	0.0149253731343284
+regulation of RNA stability	regulation of lipid metabolic process	1	0.0075187969924812
+regulation of RNA stability	regulation of mRNA metabolic process	38	0.339285714285714
+regulation of RNA stability	regulation of synapse organization	0	0
+regulation of RNA stability	response to endoplasmic reticulum stress	1	0.0111111111111111
+regulation of RNA stability	response to nutrient	0	0
+regulation of RNA stability	response to transforming growth factor beta	2	0.0173913043478261
+regulation of RNA stability	ribosome biogenesis	3	0.013953488372093
+regulation of RNA stability	small molecule catabolic process	0	0
+regulation of RNA stability	sprouting angiogenesis	1	0.0119047619047619
+regulation of RNA stability	stem cell proliferation	2	0.0256410256410256
+regulation of RNA stability	tRNA metabolic process	0	0
+regulation of RNA stability	tricarboxylic acid cycle	0	0
+regulation of RNA stability	vascular transport	0	0
+potassium ion transmembrane transport	proteinogenic amino acid metabolic process	0	0
+potassium ion transmembrane transport	regulation of RNA stability	0	0
+potassium ion transmembrane transport	regulation of angiogenesis	0	0
+potassium ion transmembrane transport	regulation of cell junction assembly	1	0.0078740157480315
+potassium ion transmembrane transport	regulation of leukocyte migration	0	0
+potassium ion transmembrane transport	regulation of lipid metabolic process	2	0.016
+potassium ion transmembrane transport	regulation of mRNA metabolic process	0	0
+potassium ion transmembrane transport	regulation of synapse organization	0	0
+potassium ion transmembrane transport	response to endoplasmic reticulum stress	1	0.0120481927710843
+potassium ion transmembrane transport	response to nutrient	0	0
+potassium ion transmembrane transport	response to transforming growth factor beta	1	0.00917431192660551
+potassium ion transmembrane transport	ribosome biogenesis	0	0
+potassium ion transmembrane transport	small molecule catabolic process	0	0
+potassium ion transmembrane transport	sprouting angiogenesis	0	0
+potassium ion transmembrane transport	stem cell proliferation	0	0
+potassium ion transmembrane transport	tRNA metabolic process	0	0
+potassium ion transmembrane transport	tricarboxylic acid cycle	0	0
+potassium ion transmembrane transport	vascular transport	0	0
+ribosome biogenesis	small molecule catabolic process	0	0
+ribosome biogenesis	sprouting angiogenesis	0	0
+ribosome biogenesis	stem cell proliferation	0	0
+ribosome biogenesis	tRNA metabolic process	9	0.0368852459016393
+ribosome biogenesis	tricarboxylic acid cycle	0	0
+ribosome biogenesis	vascular transport	0	0
+cytoplasmic translation	dendrite development	0	0
+cytoplasmic translation	epithelial tube morphogenesis	0	0
+cytoplasmic translation	establishment of organelle localization	1	0.00549450549450549
+cytoplasmic translation	extracellular matrix organization	0	0
+cytoplasmic translation	fat cell differentiation	0	0
+cytoplasmic translation	gamma-delta T cell differentiation	0	0
+cytoplasmic translation	hematopoietic or lymphoid organ development	0	0
+cytoplasmic translation	hormone metabolic process	0	0
+cytoplasmic translation	iron-sulfur cluster assembly	0	0
+cytoplasmic translation	learning or memory	0	0
+cytoplasmic translation	mitochondrial gene expression	0	0
+cytoplasmic translation	mitochondrial respirasome assembly	0	0
+cytoplasmic translation	positive regulation of cell cycle	1	0.00636942675159236
+cytoplasmic translation	potassium ion transmembrane transport	0	0
+cytoplasmic translation	proteinogenic amino acid metabolic process	0	0
+cytoplasmic translation	regulation of RNA stability	3	0.0217391304347826
+cytoplasmic translation	regulation of angiogenesis	0	0
+cytoplasmic translation	regulation of cell junction assembly	0	0
+cytoplasmic translation	regulation of leukocyte migration	0	0
+cytoplasmic translation	regulation of lipid metabolic process	0	0
+cytoplasmic translation	regulation of mRNA metabolic process	4	0.018957345971564
+cytoplasmic translation	regulation of synapse organization	0	0
+cytoplasmic translation	response to endoplasmic reticulum stress	1	0.00645161290322581
+cytoplasmic translation	response to nutrient	0	0
+cytoplasmic translation	response to transforming growth factor beta	0	0
+cytoplasmic translation	ribosome biogenesis	34	0.136546184738956
+cytoplasmic translation	small molecule catabolic process	0	0
+cytoplasmic translation	sprouting angiogenesis	0	0
+cytoplasmic translation	stem cell proliferation	1	0.00694444444444444
+cytoplasmic translation	tRNA metabolic process	0	0
+cytoplasmic translation	tricarboxylic acid cycle	0	0
+cytoplasmic translation	vascular transport	0	0
+antigen receptor-mediated signaling pathway	artery development	0	0
+antigen receptor-mediated signaling pathway	cell fate specification	0	0
+antigen receptor-mediated signaling pathway	cell-matrix adhesion	3	0.0218978102189781
+antigen receptor-mediated signaling pathway	cytoplasmic translation	4	0.0239520958083832
+antigen receptor-mediated signaling pathway	dendrite development	0	0
+antigen receptor-mediated signaling pathway	epithelial tube morphogenesis	0	0
+antigen receptor-mediated signaling pathway	establishment of organelle localization	0	0
+antigen receptor-mediated signaling pathway	extracellular matrix organization	0	0
+antigen receptor-mediated signaling pathway	fat cell differentiation	0	0
+antigen receptor-mediated signaling pathway	gamma-delta T cell differentiation	1	0.0128205128205128
+antigen receptor-mediated signaling pathway	hematopoietic or lymphoid organ development	4	0.0481927710843374
+antigen receptor-mediated signaling pathway	hormone metabolic process	1	0.008
+antigen receptor-mediated signaling pathway	iron-sulfur cluster assembly	0	0
+antigen receptor-mediated signaling pathway	learning or memory	0	0
+antigen receptor-mediated signaling pathway	mitochondrial gene expression	0	0
+antigen receptor-mediated signaling pathway	mitochondrial respirasome assembly	0	0
+antigen receptor-mediated signaling pathway	positive regulation of cell cycle	0	0
+antigen receptor-mediated signaling pathway	potassium ion transmembrane transport	0	0
+antigen receptor-mediated signaling pathway	proteinogenic amino acid metabolic process	0	0
+antigen receptor-mediated signaling pathway	regulation of RNA stability	0	0
+antigen receptor-mediated signaling pathway	regulation of angiogenesis	0	0
+antigen receptor-mediated signaling pathway	regulation of cell junction assembly	2	0.0122699386503067
+antigen receptor-mediated signaling pathway	regulation of leukocyte migration	2	0.0208333333333333
+antigen receptor-mediated signaling pathway	regulation of lipid metabolic process	0	0
+antigen receptor-mediated signaling pathway	regulation of mRNA metabolic process	1	0.00558659217877095
+antigen receptor-mediated signaling pathway	regulation of synapse organization	0	0
+antigen receptor-mediated signaling pathway	response to endoplasmic reticulum stress	0	0
+antigen receptor-mediated signaling pathway	response to nutrient	1	0.0105263157894737
+antigen receptor-mediated signaling pathway	response to transforming growth factor beta	0	0
+antigen receptor-mediated signaling pathway	ribosome biogenesis	0	0
+antigen receptor-mediated signaling pathway	small molecule catabolic process	0	0
+antigen receptor-mediated signaling pathway	sprouting angiogenesis	0	0
+antigen receptor-mediated signaling pathway	stem cell proliferation	0	0
+antigen receptor-mediated signaling pathway	tRNA metabolic process	0	0
+antigen receptor-mediated signaling pathway	tricarboxylic acid cycle	0	0
+antigen receptor-mediated signaling pathway	vascular transport	0	0
+tRNA metabolic process	tricarboxylic acid cycle	0	0
+tRNA metabolic process	vascular transport	0	0
+RNA splicing	T cell proliferation	0	0
+RNA splicing	actin filament organization	1	0.00442477876106195
+RNA splicing	aerobic respiration	0	0
+RNA splicing	antigen receptor-mediated signaling pathway	1	0.00462962962962963
+RNA splicing	artery development	0	0
+RNA splicing	cell fate specification	0	0
+RNA splicing	cell-matrix adhesion	1	0.00454545454545455
+RNA splicing	cytoplasmic translation	5	0.0202429149797571
+RNA splicing	dendrite development	0	0
+RNA splicing	epithelial tube morphogenesis	1	0.004149377593361
+RNA splicing	establishment of organelle localization	2	0.00881057268722467
+RNA splicing	extracellular matrix organization	1	0.00401606425702811
+RNA splicing	fat cell differentiation	0	0
+RNA splicing	gamma-delta T cell differentiation	0	0
+RNA splicing	hematopoietic or lymphoid organ development	0	0
+RNA splicing	hormone metabolic process	0	0
+RNA splicing	iron-sulfur cluster assembly	0	0
+RNA splicing	learning or memory	0	0
+RNA splicing	mitochondrial gene expression	2	0.00862068965517241
+RNA splicing	mitochondrial respirasome assembly	0	0
+RNA splicing	positive regulation of cell cycle	2	0.0099009900990099
+RNA splicing	potassium ion transmembrane transport	0	0
+RNA splicing	proteinogenic amino acid metabolic process	0	0
+RNA splicing	regulation of RNA stability	8	0.0446927374301676
+RNA splicing	regulation of angiogenesis	1	0.00483091787439614
+RNA splicing	regulation of cell junction assembly	1	0.00408163265306122
+RNA splicing	regulation of leukocyte migration	0	0
+RNA splicing	regulation of lipid metabolic process	0	0
+RNA splicing	regulation of mRNA metabolic process	53	0.254807692307692
+RNA splicing	regulation of synapse organization	0	0
+RNA splicing	response to endoplasmic reticulum stress	2	0.01
+RNA splicing	response to nutrient	0	0
+RNA splicing	response to transforming growth factor beta	0	0
+RNA splicing	ribosome biogenesis	9	0.028125
+RNA splicing	small molecule catabolic process	0	0
+RNA splicing	sprouting angiogenesis	0	0
+RNA splicing	stem cell proliferation	1	0.00526315789473684
+RNA splicing	tRNA metabolic process	8	0.0373831775700935
+RNA splicing	tricarboxylic acid cycle	0	0
+RNA splicing	vascular transport	0	0
+gamma-delta T cell differentiation	hematopoietic or lymphoid organ development	1	0.0344827586206897
+gamma-delta T cell differentiation	hormone metabolic process	0	0
+gamma-delta T cell differentiation	iron-sulfur cluster assembly	0	0
+gamma-delta T cell differentiation	learning or memory	0	0
+gamma-delta T cell differentiation	mitochondrial gene expression	0	0
+gamma-delta T cell differentiation	mitochondrial respirasome assembly	0	0
+gamma-delta T cell differentiation	positive regulation of cell cycle	1	0.0153846153846154
+gamma-delta T cell differentiation	potassium ion transmembrane transport	0	0
+gamma-delta T cell differentiation	proteinogenic amino acid metabolic process	0	0
+gamma-delta T cell differentiation	regulation of RNA stability	0	0
+gamma-delta T cell differentiation	regulation of angiogenesis	0	0
+gamma-delta T cell differentiation	regulation of cell junction assembly	0	0
+gamma-delta T cell differentiation	regulation of leukocyte migration	0	0
+gamma-delta T cell differentiation	regulation of lipid metabolic process	1	0.00943396226415094
+gamma-delta T cell differentiation	regulation of mRNA metabolic process	0	0
+gamma-delta T cell differentiation	regulation of synapse organization	0	0
+gamma-delta T cell differentiation	response to endoplasmic reticulum stress	0	0
+gamma-delta T cell differentiation	response to nutrient	0	0
+gamma-delta T cell differentiation	response to transforming growth factor beta	0	0
+gamma-delta T cell differentiation	ribosome biogenesis	0	0
+gamma-delta T cell differentiation	small molecule catabolic process	0	0
+gamma-delta T cell differentiation	sprouting angiogenesis	1	0.0175438596491228
+gamma-delta T cell differentiation	stem cell proliferation	0	0
+gamma-delta T cell differentiation	tRNA metabolic process	0	0
+gamma-delta T cell differentiation	tricarboxylic acid cycle	0	0
+gamma-delta T cell differentiation	vascular transport	0	0
+proteinogenic amino acid metabolic process	regulation of RNA stability	0	0
+proteinogenic amino acid metabolic process	regulation of angiogenesis	1	0.00980392156862745
+proteinogenic amino acid metabolic process	regulation of cell junction assembly	0	0
+proteinogenic amino acid metabolic process	regulation of leukocyte migration	0	0
+proteinogenic amino acid metabolic process	regulation of lipid metabolic process	0	0
+proteinogenic amino acid metabolic process	regulation of mRNA metabolic process	0	0
+proteinogenic amino acid metabolic process	regulation of synapse organization	0	0
+proteinogenic amino acid metabolic process	response to endoplasmic reticulum stress	0	0
+proteinogenic amino acid metabolic process	response to nutrient	0	0
+proteinogenic amino acid metabolic process	response to transforming growth factor beta	0	0
+proteinogenic amino acid metabolic process	ribosome biogenesis	0	0
+proteinogenic amino acid metabolic process	small molecule catabolic process	13	0.110169491525424
+proteinogenic amino acid metabolic process	sprouting angiogenesis	0	0
+proteinogenic amino acid metabolic process	stem cell proliferation	0	0
+proteinogenic amino acid metabolic process	tRNA metabolic process	0	0
+proteinogenic amino acid metabolic process	tricarboxylic acid cycle	0	0
+proteinogenic amino acid metabolic process	vascular transport	0	0
+regulation of angiogenesis	regulation of cell junction assembly	11	0.0758620689655172
+regulation of angiogenesis	regulation of leukocyte migration	3	0.0348837209302326
+regulation of angiogenesis	regulation of lipid metabolic process	4	0.0264900662251656
+regulation of angiogenesis	regulation of mRNA metabolic process	2	0.0118343195266272
+regulation of angiogenesis	regulation of synapse organization	0	0
+regulation of angiogenesis	response to endoplasmic reticulum stress	1	0.00900900900900901
+regulation of angiogenesis	response to nutrient	1	0.0116279069767442
+regulation of angiogenesis	response to transforming growth factor beta	9	0.0697674418604651
+regulation of angiogenesis	ribosome biogenesis	0	0
+regulation of angiogenesis	small molecule catabolic process	2	0.0138888888888889
+regulation of angiogenesis	sprouting angiogenesis	15	0.164835164835165
+regulation of angiogenesis	stem cell proliferation	2	0.0202020202020202
+regulation of angiogenesis	tRNA metabolic process	1	0.00763358778625954
+regulation of angiogenesis	tricarboxylic acid cycle	0	0
+regulation of angiogenesis	vascular transport	1	0.0142857142857143
+cell fate specification	cell-matrix adhesion	0	0
+cell fate specification	cytoplasmic translation	0	0
+cell fate specification	dendrite development	0	0
+cell fate specification	epithelial tube morphogenesis	2	0.0212765957446809
+cell fate specification	establishment of organelle localization	0	0
+cell fate specification	extracellular matrix organization	0	0
+cell fate specification	fat cell differentiation	0	0
+cell fate specification	gamma-delta T cell differentiation	0	0
+cell fate specification	hematopoietic or lymphoid organ development	0	0
+cell fate specification	hormone metabolic process	0	0
+cell fate specification	iron-sulfur cluster assembly	0	0
+cell fate specification	learning or memory	0	0
+cell fate specification	mitochondrial gene expression	0	0
+cell fate specification	mitochondrial respirasome assembly	0	0
+cell fate specification	positive regulation of cell cycle	0	0
+cell fate specification	potassium ion transmembrane transport	0	0
+cell fate specification	proteinogenic amino acid metabolic process	0	0
+cell fate specification	regulation of RNA stability	0	0
+cell fate specification	regulation of angiogenesis	0	0
+cell fate specification	regulation of cell junction assembly	1	0.0101010101010101
+cell fate specification	regulation of leukocyte migration	0	0
+cell fate specification	regulation of lipid metabolic process	0	0
+cell fate specification	regulation of mRNA metabolic process	0	0
+cell fate specification	regulation of synapse organization	0	0
+cell fate specification	response to endoplasmic reticulum stress	0	0
+cell fate specification	response to nutrient	0	0
+cell fate specification	response to transforming growth factor beta	0	0
+cell fate specification	ribosome biogenesis	0	0
+cell fate specification	small molecule catabolic process	0	0
+cell fate specification	sprouting angiogenesis	0	0
+cell fate specification	stem cell proliferation	1	0.0227272727272727
+cell fate specification	tRNA metabolic process	0	0
+cell fate specification	tricarboxylic acid cycle	0	0
+cell fate specification	vascular transport	0	0
+T cell proliferation	actin filament organization	0	0
+T cell proliferation	aerobic respiration	0	0
+T cell proliferation	antigen receptor-mediated signaling pathway	1	0.0133333333333333
+T cell proliferation	artery development	0	0
+T cell proliferation	cell fate specification	0	0
+T cell proliferation	cell-matrix adhesion	0	0
+T cell proliferation	cytoplasmic translation	0	0
+T cell proliferation	dendrite development	0	0
+T cell proliferation	epithelial tube morphogenesis	1	0.01
+T cell proliferation	establishment of organelle localization	0	0
+T cell proliferation	extracellular matrix organization	0	0
+T cell proliferation	fat cell differentiation	0	0
+T cell proliferation	gamma-delta T cell differentiation	0	0
+T cell proliferation	hematopoietic or lymphoid organ development	1	0.0384615384615385
+T cell proliferation	hormone metabolic process	0	0
+T cell proliferation	iron-sulfur cluster assembly	0	0
+T cell proliferation	learning or memory	0	0
+T cell proliferation	mitochondrial gene expression	0	0
+T cell proliferation	mitochondrial respirasome assembly	0	0
+T cell proliferation	positive regulation of cell cycle	0	0
+T cell proliferation	potassium ion transmembrane transport	0	0
+T cell proliferation	proteinogenic amino acid metabolic process	0	0
+T cell proliferation	regulation of RNA stability	0	0
+T cell proliferation	regulation of angiogenesis	0	0
+T cell proliferation	regulation of cell junction assembly	1	0.00961538461538462
+T cell proliferation	regulation of leukocyte migration	0	0
+T cell proliferation	regulation of lipid metabolic process	0	0
+T cell proliferation	regulation of mRNA metabolic process	0	0
+T cell proliferation	regulation of synapse organization	0	0
+T cell proliferation	response to endoplasmic reticulum stress	0	0
+T cell proliferation	response to nutrient	0	0
+T cell proliferation	response to transforming growth factor beta	0	0
+T cell proliferation	ribosome biogenesis	0	0
+T cell proliferation	small molecule catabolic process	0	0
+T cell proliferation	sprouting angiogenesis	0	0
+T cell proliferation	stem cell proliferation	1	0.0204081632653061
+T cell proliferation	tRNA metabolic process	0	0
+T cell proliferation	tricarboxylic acid cycle	0	0
+T cell proliferation	vascular transport	1	0.0526315789473684
+hematopoietic or lymphoid organ development	hormone metabolic process	1	0.0131578947368421
+hematopoietic or lymphoid organ development	iron-sulfur cluster assembly	0	0
+hematopoietic or lymphoid organ development	learning or memory	0	0
+hematopoietic or lymphoid organ development	mitochondrial gene expression	0	0
+hematopoietic or lymphoid organ development	mitochondrial respirasome assembly	0	0
+hematopoietic or lymphoid organ development	positive regulation of cell cycle	1	0.0136986301369863
+hematopoietic or lymphoid organ development	potassium ion transmembrane transport	0	0
+hematopoietic or lymphoid organ development	proteinogenic amino acid metabolic process	0	0
+hematopoietic or lymphoid organ development	regulation of RNA stability	0	0
+hematopoietic or lymphoid organ development	regulation of angiogenesis	0	0
+hematopoietic or lymphoid organ development	regulation of cell junction assembly	0	0
+hematopoietic or lymphoid organ development	regulation of leukocyte migration	2	0.0425531914893617
+hematopoietic or lymphoid organ development	regulation of lipid metabolic process	3	0.0267857142857143
+hematopoietic or lymphoid organ development	regulation of mRNA metabolic process	0	0
+hematopoietic or lymphoid organ development	regulation of synapse organization	0	0
+hematopoietic or lymphoid organ development	response to endoplasmic reticulum stress	0	0
+hematopoietic or lymphoid organ development	response to nutrient	0	0
+hematopoietic or lymphoid organ development	response to transforming growth factor beta	0	0
+hematopoietic or lymphoid organ development	ribosome biogenesis	0	0
+hematopoietic or lymphoid organ development	small molecule catabolic process	1	0.00952380952380952
+hematopoietic or lymphoid organ development	sprouting angiogenesis	0	0
+hematopoietic or lymphoid organ development	stem cell proliferation	1	0.0166666666666667
+hematopoietic or lymphoid organ development	tRNA metabolic process	0	0
+hematopoietic or lymphoid organ development	tricarboxylic acid cycle	0	0
+hematopoietic or lymphoid organ development	vascular transport	0	0
+fat cell differentiation	gamma-delta T cell differentiation	1	0.0153846153846154
+fat cell differentiation	hematopoietic or lymphoid organ development	3	0.0422535211267606
+fat cell differentiation	hormone metabolic process	3	0.0272727272727273
+fat cell differentiation	iron-sulfur cluster assembly	0	0
+fat cell differentiation	learning or memory	0	0
+fat cell differentiation	mitochondrial gene expression	0	0
+fat cell differentiation	mitochondrial respirasome assembly	0	0
+fat cell differentiation	positive regulation of cell cycle	0	0
+fat cell differentiation	potassium ion transmembrane transport	0	0
+fat cell differentiation	proteinogenic amino acid metabolic process	0	0
+fat cell differentiation	regulation of RNA stability	1	0.0108695652173913
+fat cell differentiation	regulation of angiogenesis	3	0.027027027027027
+fat cell differentiation	regulation of cell junction assembly	3	0.0201342281879195
+fat cell differentiation	regulation of leukocyte migration	4	0.0493827160493827
+fat cell differentiation	regulation of lipid metabolic process	8	0.0559440559440559
+fat cell differentiation	regulation of mRNA metabolic process	2	0.0121212121212121
+fat cell differentiation	regulation of synapse organization	1	0.0106382978723404
+fat cell differentiation	response to endoplasmic reticulum stress	0	0
+fat cell differentiation	response to nutrient	4	0.0506329113924051
+fat cell differentiation	response to transforming growth factor beta	4	0.0307692307692308
+fat cell differentiation	ribosome biogenesis	0	0
+fat cell differentiation	small molecule catabolic process	3	0.0215827338129496
+fat cell differentiation	sprouting angiogenesis	2	0.02
+fat cell differentiation	stem cell proliferation	2	0.0210526315789474
+fat cell differentiation	tRNA metabolic process	0	0
+fat cell differentiation	tricarboxylic acid cycle	0	0
+fat cell differentiation	vascular transport	0	0
+regulation of leukocyte migration	regulation of lipid metabolic process	2	0.0161290322580645
+regulation of leukocyte migration	regulation of mRNA metabolic process	1	0.00709219858156028
+regulation of leukocyte migration	regulation of synapse organization	0	0
+regulation of leukocyte migration	response to endoplasmic reticulum stress	1	0.0121951219512195
+regulation of leukocyte migration	response to nutrient	1	0.0175438596491228
+regulation of leukocyte migration	response to transforming growth factor beta	1	0.00925925925925926
+regulation of leukocyte migration	ribosome biogenesis	0	0
+regulation of leukocyte migration	small molecule catabolic process	0	0
+regulation of leukocyte migration	sprouting angiogenesis	4	0.0547945205479452
+regulation of leukocyte migration	stem cell proliferation	1	0.0140845070422535
+regulation of leukocyte migration	tRNA metabolic process	0	0
+regulation of leukocyte migration	tricarboxylic acid cycle	0	0
+regulation of leukocyte migration	vascular transport	0	0
+regulation of synapse organization	response to endoplasmic reticulum stress	1	0.0108695652173913
+regulation of synapse organization	response to nutrient	0	0
+regulation of synapse organization	response to transforming growth factor beta	0	0
+regulation of synapse organization	ribosome biogenesis	0	0
+regulation of synapse organization	small molecule catabolic process	0	0
+regulation of synapse organization	sprouting angiogenesis	0	0
+regulation of synapse organization	stem cell proliferation	0	0
+regulation of synapse organization	tRNA metabolic process	0	0
+regulation of synapse organization	tricarboxylic acid cycle	0	0
+regulation of synapse organization	vascular transport	0	0
+learning or memory	mitochondrial gene expression	0	0
+learning or memory	mitochondrial respirasome assembly	0	0
+learning or memory	positive regulation of cell cycle	1	0.0121951219512195
+learning or memory	potassium ion transmembrane transport	1	0.0172413793103448
+learning or memory	proteinogenic amino acid metabolic process	0	0
+learning or memory	regulation of RNA stability	0	0
+learning or memory	regulation of angiogenesis	0	0
+learning or memory	regulation of cell junction assembly	4	0.0330578512396694
+learning or memory	regulation of leukocyte migration	0	0
+learning or memory	regulation of lipid metabolic process	1	0.00813008130081301
+learning or memory	regulation of mRNA metabolic process	0	0
+learning or memory	regulation of synapse organization	6	0.0967741935483871
+learning or memory	response to endoplasmic reticulum stress	0	0
+learning or memory	response to nutrient	0	0
+learning or memory	response to transforming growth factor beta	0	0
+learning or memory	ribosome biogenesis	0	0
+learning or memory	small molecule catabolic process	0	0
+learning or memory	sprouting angiogenesis	0	0
+learning or memory	stem cell proliferation	0	0
+learning or memory	tRNA metabolic process	0	0
+learning or memory	tricarboxylic acid cycle	0	0
+learning or memory	vascular transport	0	0
+dendrite development	epithelial tube morphogenesis	0	0
+dendrite development	establishment of organelle localization	0	0
+dendrite development	extracellular matrix organization	0	0
+dendrite development	fat cell differentiation	0	0
+dendrite development	gamma-delta T cell differentiation	0	0
+dendrite development	hematopoietic or lymphoid organ development	0	0
+dendrite development	hormone metabolic process	1	0.0120481927710843
+dendrite development	iron-sulfur cluster assembly	0	0
+dendrite development	learning or memory	5	0.102040816326531
+dendrite development	mitochondrial gene expression	0	0
+dendrite development	mitochondrial respirasome assembly	0	0
+dendrite development	positive regulation of cell cycle	0	0
+dendrite development	potassium ion transmembrane transport	0	0
+dendrite development	proteinogenic amino acid metabolic process	0	0
+dendrite development	regulation of RNA stability	0	0
+dendrite development	regulation of angiogenesis	0	0
+dendrite development	regulation of cell junction assembly	8	0.0695652173913043
+dendrite development	regulation of leukocyte migration	0	0
+dendrite development	regulation of lipid metabolic process	0	0
+dendrite development	regulation of mRNA metabolic process	0	0
+dendrite development	regulation of synapse organization	17	0.346938775510204
+dendrite development	response to endoplasmic reticulum stress	1	0.0128205128205128
+dendrite development	response to nutrient	0	0
+dendrite development	response to transforming growth factor beta	0	0
+dendrite development	ribosome biogenesis	0	0
+dendrite development	small molecule catabolic process	0	0
+dendrite development	sprouting angiogenesis	0	0
+dendrite development	stem cell proliferation	0	0
+dendrite development	tRNA metabolic process	0	0
+dendrite development	tricarboxylic acid cycle	0	0
+dendrite development	vascular transport	0	0

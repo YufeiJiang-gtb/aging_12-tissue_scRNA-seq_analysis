@@ -1,0 +1,5 @@
+Description	DG neuron	CA neuron	Excitatory/inhibitory neuron	Interneuron	total_count
+positive regulation of cell projection organization	2	0	0	1	3
+learning or memory	0	6	0	1	7
+cognition	0	6	0	1	7
+regulation of organ growth	0	0	2	0	2

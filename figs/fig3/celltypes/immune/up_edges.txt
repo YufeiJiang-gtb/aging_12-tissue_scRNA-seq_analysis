@@ -1,0 +1,11 @@
+GO_Term_A	GO_Term_B	Shared_Genes	Jaccard_Index
+MHC class II protein complex assembly	T cell differentiation	2	0.142857142857143
+MHC class II protein complex assembly	regulation of antigen processing and presentation	2	0.133333333333333
+MHC class II protein complex assembly	ribosomal small subunit biogenesis	0	0
+MHC class II protein complex assembly	sequestering of actin monomers	0	0
+T cell differentiation	regulation of antigen processing and presentation	1	0.0625
+T cell differentiation	ribosomal small subunit biogenesis	0	0
+T cell differentiation	sequestering of actin monomers	0	0
+regulation of antigen processing and presentation	ribosomal small subunit biogenesis	0	0
+regulation of antigen processing and presentation	sequestering of actin monomers	0	0
+ribosomal small subunit biogenesis	sequestering of actin monomers	0	0

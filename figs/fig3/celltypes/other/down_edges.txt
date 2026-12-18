@@ -1,0 +1,4 @@
+GO_Term_A	GO_Term_B	Shared_Genes	Jaccard_Index
+defense response to bacterium	humoral immune response	3	0.176470588235294
+defense response to bacterium	leukocyte aggregation	0	0
+humoral immune response	leukocyte aggregation	2	0.125

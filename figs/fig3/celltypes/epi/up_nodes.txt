@@ -1,0 +1,6 @@
+Description	Stem cell	Goblet cell	Transient-amplifying cell	Enterocyte	Progenitor cell	Proximal tubule cell	Distal tubule cell	Hepatocyte	total_count
+ribosome assembly	3	3	2	0	0	0	0	0	8
+organic hydroxy compound catabolic process	0	0	0	6	0	0	0	0	6
+lipid transport	0	0	0	0	1	0	1	0	2
+iron-sulfur cluster assembly	0	0	0	0	0	4	0	0	4
+aromatic amino acid family catabolic process	0	0	0	0	0	0	0	10	10

@@ -1,0 +1,11 @@
+GO_Term_A	GO_Term_B	Shared_Genes	Jaccard_Index
+acute inflammatory response to antigenic stimulus	chronic inflammatory response	0	0
+acute inflammatory response to antigenic stimulus	collagen catabolic process	0	0
+acute inflammatory response to antigenic stimulus	killing by host of symbiont cells	1	0.0588235294117647
+acute inflammatory response to antigenic stimulus	type II hypersensitivity	7	0.583333333333333
+chronic inflammatory response	collagen catabolic process	0	0
+chronic inflammatory response	killing by host of symbiont cells	1	0.0833333333333333
+chronic inflammatory response	type II hypersensitivity	0	0
+collagen catabolic process	killing by host of symbiont cells	0	0
+collagen catabolic process	type II hypersensitivity	0	0
+killing by host of symbiont cells	type II hypersensitivity	0	0

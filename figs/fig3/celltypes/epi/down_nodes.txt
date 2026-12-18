@@ -1,0 +1,6 @@
+Description	Stem cell	Goblet cell	Transient-amplifying cell	Enterocyte	Alveolar cell	Proximal tubule cell	Hepatocyte	total_count
+chaperone-mediated protein folding	3	5	2	0	0	0	9	19
+response to muscle stretch	2	3	2	3	0	3	5	18
+miRNA transcription	2	3	3	0	0	6	0	14
+regulation of monocyte differentiation	0	2	2	3	0	3	4	14
+hydrogen peroxide catabolic process	0	0	0	0	4	0	0	4

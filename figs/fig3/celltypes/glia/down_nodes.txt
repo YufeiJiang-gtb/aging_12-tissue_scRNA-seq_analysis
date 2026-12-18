@@ -1,0 +1,5 @@
+Description	Astrocyte	Oligodendrocyte	OPC	total_count
+chaperone-mediated autophagy	1	1	0	2
+response to steroid hormone	0	2	0	2
+synaptic signaling via neuropeptide	0	1	0	1
+regulation of mRNA splicing, via spliceosome	0	0	1	1

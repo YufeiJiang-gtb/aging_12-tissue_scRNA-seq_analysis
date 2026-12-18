@@ -1,0 +1,4 @@
+GO_Term_A	GO_Term_B	Shared_Genes	Jaccard_Index
+antigen processing and presentation of exogenous peptide antigen	regulation of endothelial cell development	0	0
+antigen processing and presentation of exogenous peptide antigen	regulation of interleukin-13 production	0	0
+regulation of endothelial cell development	regulation of interleukin-13 production	0	0

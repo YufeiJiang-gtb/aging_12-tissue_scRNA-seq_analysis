@@ -1,0 +1,5 @@
+Description	DG neuron	CA neuron	Excitatory/inhibitory neuron	Interneuron	total_count
+aerobic electron transport chain	2	0	0	0	2
+regulation of mRNA splicing, via spliceosome	1	3	0	0	4
+chaperone-mediated autophagy	0	2	1	0	3
+cellular response to metal ion	0	0	2	2	4

@@ -1,0 +1,11 @@
+GO_Term_A	GO_Term_B	Shared_Genes	Jaccard_Index
+amino acid biosynthetic process	glucose catabolic process	0	0
+amino acid biosynthetic process	regulation of receptor clustering	0	0
+amino acid biosynthetic process	response to transforming growth factor beta	0	0
+amino acid biosynthetic process	spliceosomal complex assembly	0	0
+glucose catabolic process	regulation of receptor clustering	0	0
+glucose catabolic process	response to transforming growth factor beta	0	0
+glucose catabolic process	spliceosomal complex assembly	0	0
+regulation of receptor clustering	response to transforming growth factor beta	0	0
+regulation of receptor clustering	spliceosomal complex assembly	0	0
+response to transforming growth factor beta	spliceosomal complex assembly	0	0

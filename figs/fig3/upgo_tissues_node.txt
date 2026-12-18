@@ -1,0 +1,42 @@
+Description	Colon	Kidney	Lung	Spleen	Stomach	Testis	Thymus	Fat	Heart	Hippocampus	Liver	Muscle	total_count
+small molecule catabolic process	20	11	0	0	0	0	0	32	0	0	21	18	102
+vascular transport	5	0	4	0	0	1	0	6	0	0	0	0	16
+response to nutrient	10	0	0	0	0	0	0	20	0	0	0	0	30
+hormone metabolic process	12	0	20	0	0	0	0	32	0	0	11	0	75
+aerobic respiration	0	31	0	43	0	0	0	22	0	0	0	0	96
+mitochondrial respirasome assembly	0	19	0	38	0	0	0	0	0	0	0	0	57
+mitochondrial gene expression	0	20	0	68	0	0	0	0	0	0	0	10	98
+tricarboxylic acid cycle	0	8	0	10	0	0	0	0	0	0	0	0	18
+iron-sulfur cluster assembly	0	6	0	13	0	0	0	0	0	0	0	0	19
+extracellular matrix organization	0	0	57	0	14	0	0	49	0	0	26	0	146
+response to transforming growth factor beta	0	0	47	0	15	0	0	41	0	0	0	0	103
+cell-matrix adhesion	0	0	38	0	0	0	0	47	0	0	0	0	85
+artery development	0	0	25	0	0	0	0	16	0	0	11	0	52
+epithelial tube morphogenesis	0	0	46	0	22	4	0	0	0	0	37	0	109
+actin filament organization	0	0	50	0	30	0	0	0	9	0	0	0	89
+regulation of lipid metabolic process	0	0	41	0	16	0	0	59	0	0	0	0	116
+regulation of cell junction assembly	0	0	34	0	0	2	0	50	7	22	20	0	135
+response to endoplasmic reticulum stress	0	0	29	0	31	0	0	0	0	0	0	0	60
+sprouting angiogenesis	0	0	18	0	0	0	0	17	5	0	20	0	60
+positive regulation of cell cycle	0	0	31	0	30	0	0	0	0	0	0	0	61
+stem cell proliferation	0	0	18	0	15	3	0	15	0	0	9	0	60
+establishment of organelle localization	0	0	36	0	34	0	0	0	0	0	0	23	93
+regulation of mRNA metabolic process	0	0	26	61	17	0	0	0	0	0	0	33	137
+regulation of RNA stability	0	0	17	0	12	0	0	0	0	0	0	19	48
+potassium ion transmembrane transport	0	0	17	0	0	0	0	0	0	16	0	0	33
+ribosome biogenesis	0	0	0	153	29	0	0	0	0	0	0	30	212
+cytoplasmic translation	0	0	0	89	11	0	0	50	0	0	0	0	150
+antigen receptor-mediated signaling pathway	0	0	0	67	0	0	5	0	0	0	0	0	72
+tRNA metabolic process	0	0	0	64	0	0	0	0	0	0	0	11	75
+RNA splicing	0	0	0	101	25	0	0	0	0	0	0	45	171
+gamma-delta T cell differentiation	0	0	0	8	0	0	3	6	0	0	0	0	17
+proteinogenic amino acid metabolic process	0	0	0	28	0	0	0	0	0	0	18	0	46
+regulation of angiogenesis	0	0	0	0	13	0	0	45	7	0	0	0	65
+cell fate specification	0	0	0	0	0	3	0	0	0	0	0	0	3
+T cell proliferation	0	0	0	0	0	2	6	0	0	0	0	0	8
+hematopoietic or lymphoid organ development	0	0	0	0	0	0	5	15	0	0	0	0	20
+fat cell differentiation	0	0	0	0	0	0	0	55	0	0	0	0	55
+regulation of leukocyte migration	0	0	0	0	0	0	0	25	8	0	0	0	33
+regulation of synapse organization	0	0	0	0	0	0	0	0	0	40	0	0	40
+learning or memory	0	0	0	0	0	0	0	0	0	28	0	0	28
+dendrite development	0	0	0	0	0	0	0	0	0	26	0	0	26

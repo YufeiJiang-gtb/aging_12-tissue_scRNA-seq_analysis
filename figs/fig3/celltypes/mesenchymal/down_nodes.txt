@@ -1,0 +1,5 @@
+Description	Fibroblast	Adipocyte	Hepatic stellate cell	Myofiber	total_count
+complement activation	6	2	5	0	13
+positive regulation of inflammatory response	5	1	3	0	9
+aerobic electron transport chain	3	0	0	7	10
+cellular oxidant detoxification	3	0	2	0	5

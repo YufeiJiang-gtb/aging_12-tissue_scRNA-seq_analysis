@@ -1,0 +1,40 @@
+Description	Colon	Kidney	Lung	Spleen	Testis	Thymus	Fat	Heart	Hippocampus	Liver	Muscle	total_count
+DNA replication	54	0	0	0	0	0	82	0	0	41	0	177
+recombinational repair	27	0	0	0	0	0	45	0	0	33	0	105
+ribosome biogenesis	36	0	0	0	0	0	0	0	0	0	0	36
+positive regulation of cell cycle	38	0	0	0	0	0	70	0	0	47	19	174
+double-strand break repair	32	0	0	0	0	0	76	0	0	41	0	149
+chromosome segregation	35	0	0	86	0	0	119	0	0	56	0	296
+nuclear division	34	0	0	84	0	0	109	0	0	51	0	278
+reactive oxygen species metabolic process	20	33	0	56	0	0	0	0	0	39	23	171
+response to lipopolysaccharide	29	78	0	0	0	0	0	0	0	61	0	168
+B cell activation	22	51	0	0	0	0	69	0	0	70	12	224
+positive regulation of leukocyte activation	22	75	0	0	0	0	0	0	0	89	15	201
+chemotaxis	0	86	0	78	0	0	0	0	0	0	25	189
+regulation of inflammatory response	0	76	0	0	0	7	0	0	0	74	18	175
+leukocyte chemotaxis	0	58	22	51	0	4	0	0	0	0	16	151
+leukocyte proliferation	0	69	0	0	0	0	0	0	0	87	13	169
+regulation of innate immune response	0	74	0	0	0	8	0	0	0	101	0	183
+phagocytosis	0	47	0	67	0	6	0	0	0	0	10	130
+defense response to bacterium	0	58	26	65	0	9	0	0	0	50	0	208
+myeloid leukocyte mediated immunity	0	29	10	43	0	4	15	0	0	21	0	122
+antigen processing and presentation of exogenous antigen	0	18	3	0	0	7	10	0	0	15	4	57
+response to virus	0	48	19	0	0	8	0	0	0	65	0	140
+positive regulation of endocytosis	0	33	0	43	0	7	0	6	0	32	11	132
+humoral immune response	0	37	16	35	0	9	0	9	0	37	15	158
+regulation of leukocyte apoptotic process	0	22	12	0	0	3	0	0	0	25	0	62
+acute inflammatory response	0	19	12	28	0	3	0	0	0	0	0	62
+response to endoplasmic reticulum stress	0	20	0	31	0	5	62	0	0	27	0	145
+complement activation	0	8	0	10	0	7	0	6	0	0	7	38
+zymogen activation	0	8	0	0	3	0	0	0	0	0	0	11
+ATP metabolic process	0	0	0	34	0	0	0	23	8	19	16	100
+regulation of systemic arterial blood pressure	0	0	0	0	3	0	0	0	0	0	0	3
+aerobic respiration	0	0	0	0	0	0	0	43	9	0	9	61
+ATP biosynthetic process	0	0	0	0	0	0	0	18	5	0	0	23
+striated muscle contraction	0	0	0	0	0	0	0	21	0	0	11	32
+mitochondrial respirasome assembly	0	0	0	0	0	0	0	17	4	0	0	21
+protein refolding	0	0	0	0	0	0	0	3	3	7	0	13
+positive regulation of gliogenesis	0	0	0	0	0	0	0	0	5	0	0	5
+muscle cell proliferation	0	0	0	0	0	0	0	0	0	0	25	25
+fat cell differentiation	0	0	0	0	0	0	0	0	0	0	24	24
+muscle cell migration	0	0	0	0	0	0	0	0	0	0	17	17

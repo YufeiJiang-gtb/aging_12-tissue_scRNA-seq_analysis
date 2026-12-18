@@ -1,0 +1,742 @@
+GO_Term_A	GO_Term_B	Shared_Genes	Jaccard_Index
+DNA replication	acute inflammatory response	0	0
+DNA replication	aerobic respiration	0	0
+DNA replication	antigen processing and presentation of exogenous antigen	0	0
+DNA replication	chemotaxis	0	0
+DNA replication	chromosome segregation	15	0.0526315789473684
+DNA replication	complement activation	0	0
+DNA replication	defense response to bacterium	0	0
+DNA replication	double-strand break repair	40	0.208333333333333
+DNA replication	fat cell differentiation	0	0
+DNA replication	humoral immune response	0	0
+DNA replication	leukocyte chemotaxis	0	0
+DNA replication	leukocyte proliferation	2	0.00840336134453781
+DNA replication	mitochondrial respirasome assembly	0	0
+DNA replication	muscle cell migration	0	0
+DNA replication	muscle cell proliferation	0	0
+DNA replication	myeloid leukocyte mediated immunity	0	0
+DNA replication	nuclear division	15	0.0543478260869565
+DNA replication	phagocytosis	0	0
+DNA replication	positive regulation of cell cycle	21	0.092511013215859
+DNA replication	positive regulation of endocytosis	0	0
+DNA replication	positive regulation of gliogenesis	0	0
+DNA replication	positive regulation of leukocyte activation	2	0.00793650793650794
+DNA replication	protein refolding	0	0
+DNA replication	reactive oxygen species metabolic process	3	0.0133333333333333
+DNA replication	recombinational repair	31	0.191358024691358
+DNA replication	regulation of inflammatory response	0	0
+DNA replication	regulation of innate immune response	1	0.00386100386100386
+DNA replication	regulation of leukocyte apoptotic process	1	0.00609756097560976
+DNA replication	regulation of systemic arterial blood pressure	0	0
+DNA replication	response to endoplasmic reticulum stress	2	0.00862068965517241
+DNA replication	response to lipopolysaccharide	0	0
+DNA replication	response to virus	1	0.0045662100456621
+DNA replication	ribosome biogenesis	2	0.012987012987013
+DNA replication	striated muscle contraction	0	0
+DNA replication	zymogen activation	0	0
+recombinational repair	regulation of inflammatory response	1	0.00497512437810945
+recombinational repair	regulation of innate immune response	3	0.0142857142857143
+recombinational repair	regulation of leukocyte apoptotic process	0	0
+recombinational repair	regulation of systemic arterial blood pressure	0	0
+recombinational repair	response to endoplasmic reticulum stress	0	0
+recombinational repair	response to lipopolysaccharide	1	0.00510204081632653
+recombinational repair	response to virus	3	0.0176470588235294
+recombinational repair	ribosome biogenesis	1	0.00925925925925926
+recombinational repair	striated muscle contraction	0	0
+recombinational repair	zymogen activation	0	0
+ribosome biogenesis	striated muscle contraction	0	0
+ribosome biogenesis	zymogen activation	0	0
+positive regulation of cell cycle	positive regulation of endocytosis	3	0.0143540669856459
+positive regulation of cell cycle	positive regulation of gliogenesis	0	0
+positive regulation of cell cycle	positive regulation of leukocyte activation	10	0.0396825396825397
+positive regulation of cell cycle	protein refolding	0	0
+positive regulation of cell cycle	reactive oxygen species metabolic process	8	0.0350877192982456
+positive regulation of cell cycle	recombinational repair	11	0.0578947368421053
+positive regulation of cell cycle	regulation of inflammatory response	8	0.0321285140562249
+positive regulation of cell cycle	regulation of innate immune response	4	0.0151515151515152
+positive regulation of cell cycle	regulation of leukocyte apoptotic process	5	0.0297619047619048
+positive regulation of cell cycle	regulation of systemic arterial blood pressure	0	0
+positive regulation of cell cycle	response to endoplasmic reticulum stress	6	0.0254237288135593
+positive regulation of cell cycle	response to lipopolysaccharide	5	0.0202429149797571
+positive regulation of cell cycle	response to virus	2	0.00884955752212389
+positive regulation of cell cycle	ribosome biogenesis	0	0
+positive regulation of cell cycle	striated muscle contraction	1	0.00636942675159236
+positive regulation of cell cycle	zymogen activation	0	0
+double-strand break repair	fat cell differentiation	0	0
+double-strand break repair	humoral immune response	0	0
+double-strand break repair	leukocyte chemotaxis	0	0
+double-strand break repair	leukocyte proliferation	3	0.0131004366812227
+double-strand break repair	mitochondrial respirasome assembly	0	0
+double-strand break repair	muscle cell migration	0	0
+double-strand break repair	muscle cell proliferation	0	0
+double-strand break repair	myeloid leukocyte mediated immunity	1	0.00574712643678161
+double-strand break repair	nuclear division	27	0.10546875
+double-strand break repair	phagocytosis	0	0
+double-strand break repair	positive regulation of cell cycle	15	0.0666666666666667
+double-strand break repair	positive regulation of endocytosis	0	0
+double-strand break repair	positive regulation of gliogenesis	0	0
+double-strand break repair	positive regulation of leukocyte activation	5	0.020746887966805
+double-strand break repair	protein refolding	0	0
+double-strand break repair	reactive oxygen species metabolic process	2	0.00917431192660551
+double-strand break repair	recombinational repair	72	0.63716814159292
+double-strand break repair	regulation of inflammatory response	1	0.00416666666666667
+double-strand break repair	regulation of innate immune response	3	0.0120481927710843
+double-strand break repair	regulation of leukocyte apoptotic process	1	0.00641025641025641
+double-strand break repair	regulation of systemic arterial blood pressure	0	0
+double-strand break repair	response to endoplasmic reticulum stress	3	0.0134529147982063
+double-strand break repair	response to lipopolysaccharide	1	0.00425531914893617
+double-strand break repair	response to virus	3	0.0143540669856459
+double-strand break repair	ribosome biogenesis	1	0.00680272108843537
+double-strand break repair	striated muscle contraction	0	0
+double-strand break repair	zymogen activation	0	0
+chromosome segregation	complement activation	0	0
+chromosome segregation	defense response to bacterium	1	0.00336700336700337
+chromosome segregation	double-strand break repair	27	0.10188679245283
+chromosome segregation	fat cell differentiation	0	0
+chromosome segregation	humoral immune response	0	0
+chromosome segregation	leukocyte chemotaxis	2	0.00738007380073801
+chromosome segregation	leukocyte proliferation	3	0.0101010101010101
+chromosome segregation	mitochondrial respirasome assembly	0	0
+chromosome segregation	muscle cell migration	0	0
+chromosome segregation	muscle cell proliferation	0	0
+chromosome segregation	myeloid leukocyte mediated immunity	0	0
+chromosome segregation	nuclear division	120	0.519480519480519
+chromosome segregation	phagocytosis	3	0.0109489051094891
+chromosome segregation	positive regulation of cell cycle	39	0.144981412639405
+chromosome segregation	positive regulation of endocytosis	0	0
+chromosome segregation	positive regulation of gliogenesis	0	0
+chromosome segregation	positive regulation of leukocyte activation	3	0.00964630225080386
+chromosome segregation	protein refolding	2	0.0105820105820106
+chromosome segregation	reactive oxygen species metabolic process	1	0.00348432055749129
+chromosome segregation	recombinational repair	13	0.0541666666666667
+chromosome segregation	regulation of inflammatory response	1	0.00324675324675325
+chromosome segregation	regulation of innate immune response	1	0.00313479623824451
+chromosome segregation	regulation of leukocyte apoptotic process	0	0
+chromosome segregation	regulation of systemic arterial blood pressure	0	0
+chromosome segregation	response to endoplasmic reticulum stress	2	0.00684931506849315
+chromosome segregation	response to lipopolysaccharide	1	0.0033003300330033
+chromosome segregation	response to virus	1	0.003584229390681
+chromosome segregation	ribosome biogenesis	0	0
+chromosome segregation	striated muscle contraction	0	0
+chromosome segregation	zymogen activation	0	0
+nuclear division	phagocytosis	3	0.0113207547169811
+nuclear division	positive regulation of cell cycle	46	0.181818181818182
+nuclear division	positive regulation of endocytosis	2	0.00790513833992095
+nuclear division	positive regulation of gliogenesis	0	0
+nuclear division	positive regulation of leukocyte activation	4	0.0132890365448505
+nuclear division	protein refolding	2	0.0111111111111111
+nuclear division	reactive oxygen species metabolic process	4	0.0145454545454545
+nuclear division	recombinational repair	17	0.0748898678414097
+nuclear division	regulation of inflammatory response	5	0.0169491525423729
+nuclear division	regulation of innate immune response	2	0.00647249190938511
+nuclear division	regulation of leukocyte apoptotic process	1	0.00465116279069767
+nuclear division	regulation of systemic arterial blood pressure	0	0
+nuclear division	response to endoplasmic reticulum stress	4	0.0142348754448399
+nuclear division	response to lipopolysaccharide	4	0.013745704467354
+nuclear division	response to virus	3	0.0111940298507463
+nuclear division	ribosome biogenesis	0	0
+nuclear division	striated muscle contraction	0	0
+nuclear division	zymogen activation	0	0
+reactive oxygen species metabolic process	recombinational repair	1	0.00555555555555556
+reactive oxygen species metabolic process	regulation of inflammatory response	15	0.0675675675675676
+reactive oxygen species metabolic process	regulation of innate immune response	11	0.0464135021097046
+reactive oxygen species metabolic process	regulation of leukocyte apoptotic process	5	0.0337837837837838
+reactive oxygen species metabolic process	regulation of systemic arterial blood pressure	0	0
+reactive oxygen species metabolic process	response to endoplasmic reticulum stress	9	0.0422535211267606
+reactive oxygen species metabolic process	response to lipopolysaccharide	12	0.0545454545454545
+reactive oxygen species metabolic process	response to virus	9	0.0452261306532663
+reactive oxygen species metabolic process	ribosome biogenesis	0	0
+reactive oxygen species metabolic process	striated muscle contraction	2	0.0147058823529412
+reactive oxygen species metabolic process	zymogen activation	0	0
+response to lipopolysaccharide	response to virus	16	0.0769230769230769
+response to lipopolysaccharide	ribosome biogenesis	1	0.00628930817610063
+response to lipopolysaccharide	striated muscle contraction	1	0.0065359477124183
+response to lipopolysaccharide	zymogen activation	2	0.0150375939849624
+B cell activation	DNA replication	4	0.0152671755725191
+B cell activation	acute inflammatory response	3	0.0164835164835165
+B cell activation	aerobic respiration	0	0
+B cell activation	antigen processing and presentation of exogenous antigen	2	0.0116279069767442
+B cell activation	chemotaxis	11	0.039568345323741
+B cell activation	chromosome segregation	4	0.0124223602484472
+B cell activation	complement activation	3	0.0182926829268293
+B cell activation	defense response to bacterium	14	0.056
+B cell activation	double-strand break repair	12	0.0487804878048781
+B cell activation	fat cell differentiation	3	0.0179640718562874
+B cell activation	humoral immune response	12	0.0555555555555556
+B cell activation	leukocyte chemotaxis	8	0.0346320346320346
+B cell activation	leukocyte proliferation	53	0.248826291079812
+B cell activation	mitochondrial respirasome assembly	0	0
+B cell activation	muscle cell migration	1	0.00617283950617284
+B cell activation	muscle cell proliferation	3	0.0178571428571429
+B cell activation	myeloid leukocyte mediated immunity	12	0.0609137055837563
+B cell activation	nuclear division	5	0.016025641025641
+B cell activation	phagocytosis	12	0.051948051948052
+B cell activation	positive regulation of cell cycle	10	0.0378787878787879
+B cell activation	positive regulation of endocytosis	11	0.0502283105022831
+B cell activation	positive regulation of gliogenesis	0	0
+B cell activation	positive regulation of leukocyte activation	47	0.201716738197425
+B cell activation	protein refolding	0	0
+B cell activation	reactive oxygen species metabolic process	11	0.0452674897119342
+B cell activation	recombinational repair	2	0.00921658986175115
+B cell activation	regulation of inflammatory response	23	0.0912698412698413
+B cell activation	regulation of innate immune response	16	0.0592592592592593
+B cell activation	regulation of leukocyte apoptotic process	13	0.0730337078651685
+B cell activation	regulation of systemic arterial blood pressure	0	0
+B cell activation	response to endoplasmic reticulum stress	9	0.0358565737051793
+B cell activation	response to lipopolysaccharide	17	0.0671936758893281
+B cell activation	response to virus	9	0.0379746835443038
+B cell activation	ribosome biogenesis	0	0
+B cell activation	striated muscle contraction	0	0
+B cell activation	zymogen activation	0	0
+positive regulation of leukocyte activation	protein refolding	2	0.013986013986014
+positive regulation of leukocyte activation	reactive oxygen species metabolic process	14	0.0614035087719298
+positive regulation of leukocyte activation	recombinational repair	3	0.0147058823529412
+positive regulation of leukocyte activation	regulation of inflammatory response	30	0.128755364806867
+positive regulation of leukocyte activation	regulation of innate immune response	26	0.104838709677419
+positive regulation of leukocyte activation	regulation of leukocyte apoptotic process	15	0.0914634146341463
+positive regulation of leukocyte activation	regulation of systemic arterial blood pressure	0	0
+positive regulation of leukocyte activation	response to endoplasmic reticulum stress	3	0.0122448979591837
+positive regulation of leukocyte activation	response to lipopolysaccharide	27	0.116883116883117
+positive regulation of leukocyte activation	response to virus	15	0.0684931506849315
+positive regulation of leukocyte activation	ribosome biogenesis	0	0
+positive regulation of leukocyte activation	striated muscle contraction	0	0
+positive regulation of leukocyte activation	zymogen activation	2	0.013986013986014
+chemotaxis	chromosome segregation	2	0.00623052959501558
+chemotaxis	complement activation	2	0.0123456790123457
+chemotaxis	defense response to bacterium	20	0.0829875518672199
+chemotaxis	double-strand break repair	0	0
+chemotaxis	fat cell differentiation	2	0.0121212121212121
+chemotaxis	humoral immune response	19	0.0922330097087379
+chemotaxis	leukocyte chemotaxis	90	0.616438356164384
+chemotaxis	leukocyte proliferation	19	0.0778688524590164
+chemotaxis	mitochondrial respirasome assembly	0	0
+chemotaxis	muscle cell migration	2	0.0126582278481013
+chemotaxis	muscle cell proliferation	4	0.024390243902439
+chemotaxis	myeloid leukocyte mediated immunity	18	0.0957446808510638
+chemotaxis	nuclear division	4	0.0129032258064516
+chemotaxis	phagocytosis	25	0.116279069767442
+chemotaxis	positive regulation of cell cycle	3	0.0111940298507463
+chemotaxis	positive regulation of endocytosis	17	0.080952380952381
+chemotaxis	positive regulation of gliogenesis	0	0
+chemotaxis	positive regulation of leukocyte activation	25	0.0992063492063492
+chemotaxis	protein refolding	1	0.0065359477124183
+chemotaxis	reactive oxygen species metabolic process	12	0.0502092050209205
+chemotaxis	recombinational repair	0	0
+chemotaxis	regulation of inflammatory response	30	0.12396694214876
+chemotaxis	regulation of innate immune response	17	0.0639097744360902
+chemotaxis	regulation of leukocyte apoptotic process	9	0.0502793296089385
+chemotaxis	regulation of systemic arterial blood pressure	0	0
+chemotaxis	response to endoplasmic reticulum stress	4	0.0158102766798419
+chemotaxis	response to lipopolysaccharide	18	0.072289156626506
+chemotaxis	response to virus	7	0.0296610169491525
+chemotaxis	ribosome biogenesis	0	0
+chemotaxis	striated muscle contraction	1	0.00581395348837209
+chemotaxis	zymogen activation	1	0.0065359477124183
+regulation of inflammatory response	regulation of innate immune response	37	0.15948275862069
+regulation of inflammatory response	regulation of leukocyte apoptotic process	11	0.0674846625766871
+regulation of inflammatory response	regulation of systemic arterial blood pressure	0	0
+regulation of inflammatory response	response to endoplasmic reticulum stress	6	0.0253164556962025
+regulation of inflammatory response	response to lipopolysaccharide	38	0.176744186046512
+regulation of inflammatory response	response to virus	19	0.0904761904761905
+regulation of inflammatory response	ribosome biogenesis	0	0
+regulation of inflammatory response	striated muscle contraction	0	0
+regulation of inflammatory response	zymogen activation	1	0.00719424460431655
+leukocyte chemotaxis	leukocyte proliferation	13	0.065
+leukocyte chemotaxis	mitochondrial respirasome assembly	0	0
+leukocyte chemotaxis	muscle cell migration	1	0.00917431192660551
+leukocyte chemotaxis	muscle cell proliferation	2	0.0172413793103448
+leukocyte chemotaxis	myeloid leukocyte mediated immunity	16	0.114285714285714
+leukocyte chemotaxis	nuclear division	3	0.0114942528735632
+leukocyte chemotaxis	phagocytosis	18	0.104651162790698
+leukocyte chemotaxis	positive regulation of cell cycle	2	0.0091324200913242
+leukocyte chemotaxis	positive regulation of endocytosis	14	0.0858895705521472
+leukocyte chemotaxis	positive regulation of gliogenesis	0	0
+leukocyte chemotaxis	positive regulation of leukocyte activation	20	0.0966183574879227
+leukocyte chemotaxis	protein refolding	0	0
+leukocyte chemotaxis	reactive oxygen species metabolic process	8	0.0414507772020725
+leukocyte chemotaxis	recombinational repair	0	0
+leukocyte chemotaxis	regulation of inflammatory response	23	0.115577889447236
+leukocyte chemotaxis	regulation of innate immune response	11	0.0495495495495495
+leukocyte chemotaxis	regulation of leukocyte apoptotic process	7	0.0534351145038168
+leukocyte chemotaxis	regulation of systemic arterial blood pressure	0	0
+leukocyte chemotaxis	response to endoplasmic reticulum stress	5	0.0247524752475248
+leukocyte chemotaxis	response to lipopolysaccharide	12	0.0585365853658537
+leukocyte chemotaxis	response to virus	4	0.0211640211640212
+leukocyte chemotaxis	ribosome biogenesis	0	0
+leukocyte chemotaxis	striated muscle contraction	0	0
+leukocyte chemotaxis	zymogen activation	1	0.00970873786407767
+leukocyte proliferation	mitochondrial respirasome assembly	0	0
+leukocyte proliferation	muscle cell migration	2	0.0148148148148148
+leukocyte proliferation	muscle cell proliferation	4	0.0283687943262411
+leukocyte proliferation	myeloid leukocyte mediated immunity	11	0.063953488372093
+leukocyte proliferation	nuclear division	4	0.0139372822299652
+leukocyte proliferation	phagocytosis	15	0.0742574257425743
+leukocyte proliferation	positive regulation of cell cycle	7	0.029045643153527
+leukocyte proliferation	positive regulation of endocytosis	10	0.0515463917525773
+leukocyte proliferation	positive regulation of gliogenesis	0	0
+leukocyte proliferation	positive regulation of leukocyte activation	65	0.343915343915344
+leukocyte proliferation	protein refolding	0	0
+leukocyte proliferation	reactive oxygen species metabolic process	13	0.0604651162790698
+leukocyte proliferation	recombinational repair	2	0.0104712041884817
+leukocyte proliferation	regulation of inflammatory response	29	0.131818181818182
+leukocyte proliferation	regulation of innate immune response	21	0.0878661087866109
+leukocyte proliferation	regulation of leukocyte apoptotic process	17	0.114864864864865
+leukocyte proliferation	regulation of systemic arterial blood pressure	0	0
+leukocyte proliferation	response to endoplasmic reticulum stress	7	0.0308370044052863
+leukocyte proliferation	response to lipopolysaccharide	23	0.104072398190045
+leukocyte proliferation	response to virus	16	0.0784313725490196
+leukocyte proliferation	ribosome biogenesis	0	0
+leukocyte proliferation	striated muscle contraction	0	0
+leukocyte proliferation	zymogen activation	2	0.0155038759689922
+regulation of innate immune response	regulation of leukocyte apoptotic process	5	0.0277777777777778
+regulation of innate immune response	regulation of systemic arterial blood pressure	0	0
+regulation of innate immune response	response to endoplasmic reticulum stress	1	0.00395256916996047
+regulation of innate immune response	response to lipopolysaccharide	39	0.173333333333333
+regulation of innate immune response	response to virus	39	0.194029850746269
+regulation of innate immune response	ribosome biogenesis	0	0
+regulation of innate immune response	striated muscle contraction	0	0
+regulation of innate immune response	zymogen activation	4	0.0272108843537415
+phagocytosis	positive regulation of cell cycle	1	0.00446428571428571
+phagocytosis	positive regulation of endocytosis	43	0.311594202898551
+phagocytosis	positive regulation of gliogenesis	0	0
+phagocytosis	positive regulation of leukocyte activation	24	0.115942028985507
+phagocytosis	protein refolding	0	0
+phagocytosis	reactive oxygen species metabolic process	14	0.0732984293193717
+phagocytosis	recombinational repair	0	0
+phagocytosis	regulation of inflammatory response	17	0.0813397129186603
+phagocytosis	regulation of innate immune response	12	0.0533333333333333
+phagocytosis	regulation of leukocyte apoptotic process	5	0.0364963503649635
+phagocytosis	regulation of systemic arterial blood pressure	0	0
+phagocytosis	response to endoplasmic reticulum stress	4	0.0193236714975845
+phagocytosis	response to lipopolysaccharide	11	0.0523809523809524
+phagocytosis	response to virus	4	0.0207253886010363
+phagocytosis	ribosome biogenesis	0	0
+phagocytosis	striated muscle contraction	0	0
+phagocytosis	zymogen activation	0	0
+defense response to bacterium	double-strand break repair	0	0
+defense response to bacterium	fat cell differentiation	1	0.00709219858156028
+defense response to bacterium	humoral immune response	33	0.197604790419162
+defense response to bacterium	leukocyte chemotaxis	14	0.0710659898477157
+defense response to bacterium	leukocyte proliferation	21	0.0967741935483871
+defense response to bacterium	mitochondrial respirasome assembly	0	0
+defense response to bacterium	muscle cell migration	1	0.00746268656716418
+defense response to bacterium	muscle cell proliferation	1	0.00704225352112676
+defense response to bacterium	myeloid leukocyte mediated immunity	16	0.096969696969697
+defense response to bacterium	nuclear division	3	0.0104895104895105
+defense response to bacterium	phagocytosis	19	0.0969387755102041
+defense response to bacterium	positive regulation of cell cycle	3	0.0123456790123457
+defense response to bacterium	positive regulation of endocytosis	16	0.0860215053763441
+defense response to bacterium	positive regulation of gliogenesis	1	0.00819672131147541
+defense response to bacterium	positive regulation of leukocyte activation	21	0.0909090909090909
+defense response to bacterium	protein refolding	1	0.0078125
+defense response to bacterium	reactive oxygen species metabolic process	13	0.0610328638497653
+defense response to bacterium	recombinational repair	0	0
+defense response to bacterium	regulation of inflammatory response	30	0.138248847926267
+defense response to bacterium	regulation of innate immune response	30	0.131578947368421
+defense response to bacterium	regulation of leukocyte apoptotic process	8	0.0516129032258065
+defense response to bacterium	regulation of systemic arterial blood pressure	0	0
+defense response to bacterium	response to endoplasmic reticulum stress	3	0.0131004366812227
+defense response to bacterium	response to lipopolysaccharide	29	0.136150234741784
+defense response to bacterium	response to virus	19	0.0954773869346734
+defense response to bacterium	ribosome biogenesis	0	0
+defense response to bacterium	striated muscle contraction	0	0
+defense response to bacterium	zymogen activation	2	0.015748031496063
+myeloid leukocyte mediated immunity	nuclear division	0	0
+myeloid leukocyte mediated immunity	phagocytosis	19	0.134751773049645
+myeloid leukocyte mediated immunity	positive regulation of cell cycle	0	0
+myeloid leukocyte mediated immunity	positive regulation of endocytosis	12	0.0888888888888889
+myeloid leukocyte mediated immunity	positive regulation of gliogenesis	0	0
+myeloid leukocyte mediated immunity	positive regulation of leukocyte activation	12	0.0648648648648649
+myeloid leukocyte mediated immunity	protein refolding	0	0
+myeloid leukocyte mediated immunity	reactive oxygen species metabolic process	7	0.0426829268292683
+myeloid leukocyte mediated immunity	recombinational repair	0	0
+myeloid leukocyte mediated immunity	regulation of inflammatory response	15	0.0847457627118644
+myeloid leukocyte mediated immunity	regulation of innate immune response	13	0.068421052631579
+myeloid leukocyte mediated immunity	regulation of leukocyte apoptotic process	3	0.0285714285714286
+myeloid leukocyte mediated immunity	regulation of systemic arterial blood pressure	0	0
+myeloid leukocyte mediated immunity	response to endoplasmic reticulum stress	1	0.00568181818181818
+myeloid leukocyte mediated immunity	response to lipopolysaccharide	10	0.0564971751412429
+myeloid leukocyte mediated immunity	response to virus	1	0.00617283950617284
+myeloid leukocyte mediated immunity	ribosome biogenesis	0	0
+myeloid leukocyte mediated immunity	striated muscle contraction	0	0
+myeloid leukocyte mediated immunity	zymogen activation	0	0
+antigen processing and presentation of exogenous antigen	chemotaxis	3	0.0178571428571429
+antigen processing and presentation of exogenous antigen	chromosome segregation	0	0
+antigen processing and presentation of exogenous antigen	complement activation	0	0
+antigen processing and presentation of exogenous antigen	defense response to bacterium	6	0.0428571428571429
+antigen processing and presentation of exogenous antigen	double-strand break repair	0	0
+antigen processing and presentation of exogenous antigen	fat cell differentiation	0	0
+antigen processing and presentation of exogenous antigen	humoral immune response	4	0.0377358490566038
+antigen processing and presentation of exogenous antigen	leukocyte chemotaxis	3	0.0254237288135593
+antigen processing and presentation of exogenous antigen	leukocyte proliferation	5	0.034965034965035
+antigen processing and presentation of exogenous antigen	mitochondrial respirasome assembly	0	0
+antigen processing and presentation of exogenous antigen	muscle cell migration	0	0
+antigen processing and presentation of exogenous antigen	muscle cell proliferation	0	0
+antigen processing and presentation of exogenous antigen	myeloid leukocyte mediated immunity	5	0.0581395348837209
+antigen processing and presentation of exogenous antigen	nuclear division	0	0
+antigen processing and presentation of exogenous antigen	phagocytosis	4	0.0330578512396694
+antigen processing and presentation of exogenous antigen	positive regulation of cell cycle	0	0
+antigen processing and presentation of exogenous antigen	positive regulation of endocytosis	5	0.0467289719626168
+antigen processing and presentation of exogenous antigen	positive regulation of gliogenesis	0	0
+antigen processing and presentation of exogenous antigen	positive regulation of leukocyte activation	8	0.051948051948052
+antigen processing and presentation of exogenous antigen	protein refolding	1	0.0263157894736842
+antigen processing and presentation of exogenous antigen	reactive oxygen species metabolic process	1	0.00740740740740741
+antigen processing and presentation of exogenous antigen	recombinational repair	0	0
+antigen processing and presentation of exogenous antigen	regulation of inflammatory response	6	0.0397350993377483
+antigen processing and presentation of exogenous antigen	regulation of innate immune response	3	0.0181818181818182
+antigen processing and presentation of exogenous antigen	regulation of leukocyte apoptotic process	3	0.0428571428571429
+antigen processing and presentation of exogenous antigen	regulation of systemic arterial blood pressure	0	0
+antigen processing and presentation of exogenous antigen	response to endoplasmic reticulum stress	1	0.00709219858156028
+antigen processing and presentation of exogenous antigen	response to lipopolysaccharide	1	0.00662251655629139
+antigen processing and presentation of exogenous antigen	response to virus	1	0.0078740157480315
+antigen processing and presentation of exogenous antigen	ribosome biogenesis	0	0
+antigen processing and presentation of exogenous antigen	striated muscle contraction	0	0
+antigen processing and presentation of exogenous antigen	zymogen activation	0	0
+response to virus	ribosome biogenesis	1	0.00740740740740741
+response to virus	striated muscle contraction	0	0
+response to virus	zymogen activation	3	0.0277777777777778
+positive regulation of endocytosis	positive regulation of gliogenesis	1	0.0113636363636364
+positive regulation of endocytosis	positive regulation of leukocyte activation	19	0.0954773869346734
+positive regulation of endocytosis	protein refolding	2	0.021505376344086
+positive regulation of endocytosis	reactive oxygen species metabolic process	8	0.0434782608695652
+positive regulation of endocytosis	recombinational repair	0	0
+positive regulation of endocytosis	regulation of inflammatory response	17	0.086734693877551
+positive regulation of endocytosis	regulation of innate immune response	13	0.0616113744075829
+positive regulation of endocytosis	regulation of leukocyte apoptotic process	4	0.032
+positive regulation of endocytosis	regulation of systemic arterial blood pressure	0	0
+positive regulation of endocytosis	response to endoplasmic reticulum stress	8	0.0421052631578947
+positive regulation of endocytosis	response to lipopolysaccharide	13	0.0666666666666667
+positive regulation of endocytosis	response to virus	5	0.0279329608938547
+positive regulation of endocytosis	ribosome biogenesis	0	0
+positive regulation of endocytosis	striated muscle contraction	0	0
+positive regulation of endocytosis	zymogen activation	1	0.0106382978723404
+humoral immune response	leukocyte chemotaxis	17	0.107594936708861
+humoral immune response	leukocyte proliferation	16	0.0860215053763441
+humoral immune response	mitochondrial respirasome assembly	0	0
+humoral immune response	muscle cell migration	0	0
+humoral immune response	muscle cell proliferation	0	0
+humoral immune response	myeloid leukocyte mediated immunity	9	0.0661764705882353
+humoral immune response	nuclear division	2	0.00796812749003984
+humoral immune response	phagocytosis	12	0.0718562874251497
+humoral immune response	positive regulation of cell cycle	3	0.0144927536231884
+humoral immune response	positive regulation of endocytosis	15	0.0993377483443709
+humoral immune response	positive regulation of gliogenesis	1	0.0116279069767442
+humoral immune response	positive regulation of leukocyte activation	17	0.085427135678392
+humoral immune response	protein refolding	1	0.0108695652173913
+humoral immune response	reactive oxygen species metabolic process	4	0.021505376344086
+humoral immune response	recombinational repair	0	0
+humoral immune response	regulation of inflammatory response	21	0.110526315789474
+humoral immune response	regulation of innate immune response	12	0.0571428571428571
+humoral immune response	regulation of leukocyte apoptotic process	5	0.040983606557377
+humoral immune response	regulation of systemic arterial blood pressure	0	0
+humoral immune response	response to endoplasmic reticulum stress	4	0.0208333333333333
+humoral immune response	response to lipopolysaccharide	19	0.101604278074866
+humoral immune response	response to virus	11	0.064327485380117
+humoral immune response	ribosome biogenesis	0	0
+humoral immune response	striated muscle contraction	0	0
+humoral immune response	zymogen activation	0	0
+regulation of leukocyte apoptotic process	regulation of systemic arterial blood pressure	0	0
+regulation of leukocyte apoptotic process	response to endoplasmic reticulum stress	6	0.0392156862745098
+regulation of leukocyte apoptotic process	response to lipopolysaccharide	7	0.0432098765432099
+regulation of leukocyte apoptotic process	response to virus	5	0.0357142857142857
+regulation of leukocyte apoptotic process	ribosome biogenesis	0	0
+regulation of leukocyte apoptotic process	striated muscle contraction	0	0
+regulation of leukocyte apoptotic process	zymogen activation	0	0
+acute inflammatory response	aerobic respiration	0	0
+acute inflammatory response	antigen processing and presentation of exogenous antigen	5	0.0806451612903226
+acute inflammatory response	chemotaxis	11	0.064327485380117
+acute inflammatory response	chromosome segregation	1	0.00458715596330275
+acute inflammatory response	complement activation	4	0.0714285714285714
+acute inflammatory response	defense response to bacterium	13	0.0902777777777778
+acute inflammatory response	double-strand break repair	0	0
+acute inflammatory response	fat cell differentiation	0	0
+acute inflammatory response	humoral immune response	9	0.0803571428571429
+acute inflammatory response	leukocyte chemotaxis	7	0.056
+acute inflammatory response	leukocyte proliferation	5	0.0324675324675325
+acute inflammatory response	mitochondrial respirasome assembly	0	0
+acute inflammatory response	muscle cell migration	0	0
+acute inflammatory response	muscle cell proliferation	0	0
+acute inflammatory response	myeloid leukocyte mediated immunity	11	0.120879120879121
+acute inflammatory response	nuclear division	2	0.00961538461538462
+acute inflammatory response	phagocytosis	11	0.088
+acute inflammatory response	positive regulation of cell cycle	2	0.0121212121212121
+acute inflammatory response	positive regulation of endocytosis	8	0.0695652173913043
+acute inflammatory response	positive regulation of gliogenesis	0	0
+acute inflammatory response	positive regulation of leukocyte activation	7	0.0421686746987952
+acute inflammatory response	protein refolding	0	0
+acute inflammatory response	reactive oxygen species metabolic process	1	0.00684931506849315
+acute inflammatory response	recombinational repair	0	0
+acute inflammatory response	regulation of inflammatory response	18	0.12
+acute inflammatory response	regulation of innate immune response	4	0.0228571428571429
+acute inflammatory response	regulation of leukocyte apoptotic process	5	0.0632911392405063
+acute inflammatory response	regulation of systemic arterial blood pressure	0	0
+acute inflammatory response	response to endoplasmic reticulum stress	2	0.0132450331125828
+acute inflammatory response	response to lipopolysaccharide	8	0.0516129032258065
+acute inflammatory response	response to virus	4	0.0296296296296296
+acute inflammatory response	ribosome biogenesis	0	0
+acute inflammatory response	striated muscle contraction	0	0
+acute inflammatory response	zymogen activation	0	0
+response to endoplasmic reticulum stress	response to lipopolysaccharide	3	0.0127659574468085
+response to endoplasmic reticulum stress	response to virus	6	0.0288461538461538
+response to endoplasmic reticulum stress	ribosome biogenesis	0	0
+response to endoplasmic reticulum stress	striated muscle contraction	0	0
+response to endoplasmic reticulum stress	zymogen activation	0	0
+complement activation	defense response to bacterium	8	0.0610687022900763
+complement activation	double-strand break repair	0	0
+complement activation	fat cell differentiation	0	0
+complement activation	humoral immune response	21	0.25609756097561
+complement activation	leukocyte chemotaxis	1	0.00884955752212389
+complement activation	leukocyte proliferation	3	0.0217391304347826
+complement activation	mitochondrial respirasome assembly	0	0
+complement activation	muscle cell migration	0	0
+complement activation	muscle cell proliferation	0	0
+complement activation	myeloid leukocyte mediated immunity	3	0.037037037037037
+complement activation	nuclear division	1	0.00523560209424084
+complement activation	phagocytosis	6	0.0535714285714286
+complement activation	positive regulation of cell cycle	1	0.00675675675675676
+complement activation	positive regulation of endocytosis	7	0.0714285714285714
+complement activation	positive regulation of gliogenesis	0	0
+complement activation	positive regulation of leukocyte activation	3	0.0197368421052632
+complement activation	protein refolding	0	0
+complement activation	reactive oxygen species metabolic process	0	0
+complement activation	recombinational repair	0	0
+complement activation	regulation of inflammatory response	4	0.0273972602739726
+complement activation	regulation of innate immune response	2	0.0125786163522013
+complement activation	regulation of leukocyte apoptotic process	0	0
+complement activation	regulation of systemic arterial blood pressure	0	0
+complement activation	response to endoplasmic reticulum stress	0	0
+complement activation	response to lipopolysaccharide	3	0.0211267605633803
+complement activation	response to virus	1	0.00833333333333333
+complement activation	ribosome biogenesis	0	0
+complement activation	striated muscle contraction	0	0
+complement activation	zymogen activation	0	0
+ATP metabolic process	B cell activation	2	0.00900900900900901
+ATP metabolic process	DNA replication	1	0.0050761421319797
+ATP metabolic process	acute inflammatory response	1	0.00862068965517241
+ATP metabolic process	aerobic respiration	19	0.175925925925926
+ATP metabolic process	antigen processing and presentation of exogenous antigen	0	0
+ATP metabolic process	chemotaxis	2	0.0091324200913242
+ATP metabolic process	chromosome segregation	2	0.0078125
+ATP metabolic process	complement activation	2	0.0206185567010309
+ATP metabolic process	defense response to bacterium	2	0.0103092783505155
+ATP metabolic process	double-strand break repair	1	0.00529100529100529
+ATP metabolic process	fat cell differentiation	1	0.0099009900990099
+ATP metabolic process	humoral immune response	4	0.0256410256410256
+ATP metabolic process	leukocyte chemotaxis	1	0.00588235294117647
+ATP metabolic process	leukocyte proliferation	3	0.0153846153846154
+ATP metabolic process	mitochondrial respirasome assembly	16	0.197530864197531
+ATP metabolic process	muscle cell migration	3	0.0326086956521739
+ATP metabolic process	muscle cell proliferation	3	0.03
+ATP metabolic process	myeloid leukocyte mediated immunity	1	0.00714285714285714
+ATP metabolic process	nuclear division	3	0.0121951219512195
+ATP metabolic process	phagocytosis	1	0.00574712643678161
+ATP metabolic process	positive regulation of cell cycle	4	0.0198019801980198
+ATP metabolic process	positive regulation of endocytosis	5	0.0318471337579618
+ATP metabolic process	positive regulation of gliogenesis	0	0
+ATP metabolic process	positive regulation of leukocyte activation	3	0.0143540669856459
+ATP metabolic process	protein refolding	2	0.0229885057471264
+ATP metabolic process	reactive oxygen species metabolic process	12	0.0689655172413793
+ATP metabolic process	recombinational repair	1	0.00666666666666667
+ATP metabolic process	regulation of inflammatory response	6	0.0298507462686567
+ATP metabolic process	regulation of innate immune response	7	0.033175355450237
+ATP metabolic process	regulation of leukocyte apoptotic process	2	0.0165289256198347
+ATP metabolic process	regulation of systemic arterial blood pressure	0	0
+ATP metabolic process	response to endoplasmic reticulum stress	3	0.0158730158730159
+ATP metabolic process	response to lipopolysaccharide	3	0.0150753768844221
+ATP metabolic process	response to virus	2	0.0113636363636364
+ATP metabolic process	ribosome biogenesis	0	0
+ATP metabolic process	striated muscle contraction	5	0.0485436893203883
+ATP metabolic process	zymogen activation	0	0
+regulation of systemic arterial blood pressure	response to endoplasmic reticulum stress	0	0
+regulation of systemic arterial blood pressure	response to lipopolysaccharide	0	0
+regulation of systemic arterial blood pressure	response to virus	0	0
+regulation of systemic arterial blood pressure	ribosome biogenesis	0	0
+regulation of systemic arterial blood pressure	striated muscle contraction	0	0
+regulation of systemic arterial blood pressure	zymogen activation	3	0.272727272727273
+aerobic respiration	antigen processing and presentation of exogenous antigen	0	0
+aerobic respiration	chemotaxis	0	0
+aerobic respiration	chromosome segregation	0	0
+aerobic respiration	complement activation	0	0
+aerobic respiration	defense response to bacterium	0	0
+aerobic respiration	double-strand break repair	0	0
+aerobic respiration	fat cell differentiation	0	0
+aerobic respiration	humoral immune response	0	0
+aerobic respiration	leukocyte chemotaxis	0	0
+aerobic respiration	leukocyte proliferation	0	0
+aerobic respiration	mitochondrial respirasome assembly	19	0.387755102040816
+aerobic respiration	muscle cell migration	1	0.0153846153846154
+aerobic respiration	muscle cell proliferation	1	0.0136986301369863
+aerobic respiration	myeloid leukocyte mediated immunity	0	0
+aerobic respiration	nuclear division	0	0
+aerobic respiration	phagocytosis	0	0
+aerobic respiration	positive regulation of cell cycle	0	0
+aerobic respiration	positive regulation of endocytosis	0	0
+aerobic respiration	positive regulation of gliogenesis	0	0
+aerobic respiration	positive regulation of leukocyte activation	0	0
+aerobic respiration	protein refolding	0	0
+aerobic respiration	reactive oxygen species metabolic process	2	0.0129032258064516
+aerobic respiration	recombinational repair	0	0
+aerobic respiration	regulation of inflammatory response	1	0.00564971751412429
+aerobic respiration	regulation of innate immune response	0	0
+aerobic respiration	regulation of leukocyte apoptotic process	0	0
+aerobic respiration	regulation of systemic arterial blood pressure	0	0
+aerobic respiration	response to endoplasmic reticulum stress	0	0
+aerobic respiration	response to lipopolysaccharide	0	0
+aerobic respiration	response to virus	0	0
+aerobic respiration	ribosome biogenesis	0	0
+aerobic respiration	striated muscle contraction	0	0
+aerobic respiration	zymogen activation	0	0
+ATP biosynthetic process	ATP metabolic process	21	0.269230769230769
+ATP biosynthetic process	B cell activation	0	0
+ATP biosynthetic process	DNA replication	1	0.00714285714285714
+ATP biosynthetic process	acute inflammatory response	0	0
+ATP biosynthetic process	aerobic respiration	19	0.372549019607843
+ATP biosynthetic process	antigen processing and presentation of exogenous antigen	0	0
+ATP biosynthetic process	chemotaxis	0	0
+ATP biosynthetic process	chromosome segregation	0	0
+ATP biosynthetic process	complement activation	0	0
+ATP biosynthetic process	defense response to bacterium	0	0
+ATP biosynthetic process	double-strand break repair	1	0.00757575757575758
+ATP biosynthetic process	fat cell differentiation	0	0
+ATP biosynthetic process	humoral immune response	0	0
+ATP biosynthetic process	leukocyte chemotaxis	0	0
+ATP biosynthetic process	leukocyte proliferation	0	0
+ATP biosynthetic process	mitochondrial respirasome assembly	16	0.666666666666667
+ATP biosynthetic process	muscle cell migration	0	0
+ATP biosynthetic process	muscle cell proliferation	0	0
+ATP biosynthetic process	myeloid leukocyte mediated immunity	0	0
+ATP biosynthetic process	nuclear division	0	0
+ATP biosynthetic process	phagocytosis	0	0
+ATP biosynthetic process	positive regulation of cell cycle	0	0
+ATP biosynthetic process	positive regulation of endocytosis	0	0
+ATP biosynthetic process	positive regulation of gliogenesis	0	0
+ATP biosynthetic process	positive regulation of leukocyte activation	0	0
+ATP biosynthetic process	protein refolding	0	0
+ATP biosynthetic process	reactive oxygen species metabolic process	0	0
+ATP biosynthetic process	recombinational repair	1	0.010752688172043
+ATP biosynthetic process	regulation of inflammatory response	0	0
+ATP biosynthetic process	regulation of innate immune response	0	0
+ATP biosynthetic process	regulation of leukocyte apoptotic process	0	0
+ATP biosynthetic process	regulation of systemic arterial blood pressure	0	0
+ATP biosynthetic process	response to endoplasmic reticulum stress	0	0
+ATP biosynthetic process	response to lipopolysaccharide	0	0
+ATP biosynthetic process	response to virus	0	0
+ATP biosynthetic process	ribosome biogenesis	0	0
+ATP biosynthetic process	striated muscle contraction	1	0.02
+ATP biosynthetic process	zymogen activation	0	0
+striated muscle contraction	zymogen activation	0	0
+mitochondrial respirasome assembly	muscle cell migration	0	0
+mitochondrial respirasome assembly	muscle cell proliferation	0	0
+mitochondrial respirasome assembly	myeloid leukocyte mediated immunity	0	0
+mitochondrial respirasome assembly	nuclear division	0	0
+mitochondrial respirasome assembly	phagocytosis	0	0
+mitochondrial respirasome assembly	positive regulation of cell cycle	0	0
+mitochondrial respirasome assembly	positive regulation of endocytosis	0	0
+mitochondrial respirasome assembly	positive regulation of gliogenesis	0	0
+mitochondrial respirasome assembly	positive regulation of leukocyte activation	0	0
+mitochondrial respirasome assembly	protein refolding	0	0
+mitochondrial respirasome assembly	reactive oxygen species metabolic process	0	0
+mitochondrial respirasome assembly	recombinational repair	0	0
+mitochondrial respirasome assembly	regulation of inflammatory response	0	0
+mitochondrial respirasome assembly	regulation of innate immune response	0	0
+mitochondrial respirasome assembly	regulation of leukocyte apoptotic process	0	0
+mitochondrial respirasome assembly	regulation of systemic arterial blood pressure	0	0
+mitochondrial respirasome assembly	response to endoplasmic reticulum stress	0	0
+mitochondrial respirasome assembly	response to lipopolysaccharide	0	0
+mitochondrial respirasome assembly	response to virus	0	0
+mitochondrial respirasome assembly	ribosome biogenesis	0	0
+mitochondrial respirasome assembly	striated muscle contraction	0	0
+mitochondrial respirasome assembly	zymogen activation	0	0
+protein refolding	reactive oxygen species metabolic process	0	0
+protein refolding	recombinational repair	0	0
+protein refolding	regulation of inflammatory response	0	0
+protein refolding	regulation of innate immune response	3	0.0202702702702703
+protein refolding	regulation of leukocyte apoptotic process	0	0
+protein refolding	regulation of systemic arterial blood pressure	0	0
+protein refolding	response to endoplasmic reticulum stress	0	0
+protein refolding	response to lipopolysaccharide	1	0.00746268656716418
+protein refolding	response to virus	2	0.018348623853211
+protein refolding	ribosome biogenesis	0	0
+protein refolding	striated muscle contraction	0	0
+protein refolding	zymogen activation	0	0
+positive regulation of gliogenesis	positive regulation of leukocyte activation	0	0
+positive regulation of gliogenesis	protein refolding	0	0
+positive regulation of gliogenesis	reactive oxygen species metabolic process	0	0
+positive regulation of gliogenesis	recombinational repair	0	0
+positive regulation of gliogenesis	regulation of inflammatory response	0	0
+positive regulation of gliogenesis	regulation of innate immune response	0	0
+positive regulation of gliogenesis	regulation of leukocyte apoptotic process	0	0
+positive regulation of gliogenesis	regulation of systemic arterial blood pressure	0	0
+positive regulation of gliogenesis	response to endoplasmic reticulum stress	0	0
+positive regulation of gliogenesis	response to lipopolysaccharide	0	0
+positive regulation of gliogenesis	response to virus	0	0
+positive regulation of gliogenesis	ribosome biogenesis	0	0
+positive regulation of gliogenesis	striated muscle contraction	0	0
+positive regulation of gliogenesis	zymogen activation	0	0
+muscle cell proliferation	myeloid leukocyte mediated immunity	0	0
+muscle cell proliferation	nuclear division	0	0
+muscle cell proliferation	phagocytosis	3	0.0252100840336134
+muscle cell proliferation	positive regulation of cell cycle	8	0.0551724137931034
+muscle cell proliferation	positive regulation of endocytosis	0	0
+muscle cell proliferation	positive regulation of gliogenesis	0	0
+muscle cell proliferation	positive regulation of leukocyte activation	6	0.0392156862745098
+muscle cell proliferation	protein refolding	0	0
+muscle cell proliferation	reactive oxygen species metabolic process	6	0.047244094488189
+muscle cell proliferation	recombinational repair	0	0
+muscle cell proliferation	regulation of inflammatory response	5	0.0335570469798658
+muscle cell proliferation	regulation of innate immune response	1	0.00609756097560976
+muscle cell proliferation	regulation of leukocyte apoptotic process	0	0
+muscle cell proliferation	regulation of systemic arterial blood pressure	0	0
+muscle cell proliferation	response to endoplasmic reticulum stress	1	0.0072463768115942
+muscle cell proliferation	response to lipopolysaccharide	0	0
+muscle cell proliferation	response to virus	0	0
+muscle cell proliferation	ribosome biogenesis	0	0
+muscle cell proliferation	striated muscle contraction	1	0.0185185185185185
+muscle cell proliferation	zymogen activation	0	0
+fat cell differentiation	humoral immune response	0	0
+fat cell differentiation	leukocyte chemotaxis	0	0
+fat cell differentiation	leukocyte proliferation	4	0.0285714285714286
+fat cell differentiation	mitochondrial respirasome assembly	0	0
+fat cell differentiation	muscle cell migration	3	0.0789473684210526
+fat cell differentiation	muscle cell proliferation	5	0.113636363636364
+fat cell differentiation	myeloid leukocyte mediated immunity	0	0
+fat cell differentiation	nuclear division	0	0
+fat cell differentiation	phagocytosis	0	0
+fat cell differentiation	positive regulation of cell cycle	5	0.0340136054421769
+fat cell differentiation	positive regulation of endocytosis	0	0
+fat cell differentiation	positive regulation of gliogenesis	0	0
+fat cell differentiation	positive regulation of leukocyte activation	3	0.0193548387096774
+fat cell differentiation	protein refolding	0	0
+fat cell differentiation	reactive oxygen species metabolic process	2	0.0153846153846154
+fat cell differentiation	recombinational repair	0	0
+fat cell differentiation	regulation of inflammatory response	5	0.0337837837837838
+fat cell differentiation	regulation of innate immune response	1	0.00613496932515337
+fat cell differentiation	regulation of leukocyte apoptotic process	0	0
+fat cell differentiation	regulation of systemic arterial blood pressure	0	0
+fat cell differentiation	response to endoplasmic reticulum stress	1	0.0072992700729927
+fat cell differentiation	response to lipopolysaccharide	4	0.0277777777777778
+fat cell differentiation	response to virus	0	0
+fat cell differentiation	ribosome biogenesis	0	0
+fat cell differentiation	striated muscle contraction	3	0.0588235294117647
+fat cell differentiation	zymogen activation	0	0
+muscle cell migration	muscle cell proliferation	12	0.4
+muscle cell migration	myeloid leukocyte mediated immunity	0	0
+muscle cell migration	nuclear division	0	0
+muscle cell migration	phagocytosis	2	0.0178571428571429
+muscle cell migration	positive regulation of cell cycle	5	0.0357142857142857
+muscle cell migration	positive regulation of endocytosis	1	0.01
+muscle cell migration	positive regulation of gliogenesis	0	0
+muscle cell migration	positive regulation of leukocyte activation	3	0.0202702702702703
+muscle cell migration	protein refolding	0	0
+muscle cell migration	reactive oxygen species metabolic process	5	0.0416666666666667
+muscle cell migration	recombinational repair	0	0
+muscle cell migration	regulation of inflammatory response	4	0.028169014084507
+muscle cell migration	regulation of innate immune response	0	0
+muscle cell migration	regulation of leukocyte apoptotic process	0	0
+muscle cell migration	regulation of systemic arterial blood pressure	0	0
+muscle cell migration	response to endoplasmic reticulum stress	1	0.00769230769230769
+muscle cell migration	response to lipopolysaccharide	0	0
+muscle cell migration	response to virus	0	0
+muscle cell migration	ribosome biogenesis	0	0
+muscle cell migration	striated muscle contraction	1	0.0217391304347826
+muscle cell migration	zymogen activation	0	0

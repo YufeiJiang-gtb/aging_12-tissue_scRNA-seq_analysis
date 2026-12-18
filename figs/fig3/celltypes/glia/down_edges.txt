@@ -1,0 +1,7 @@
+GO_Term_A	GO_Term_B	Shared_Genes	Jaccard_Index
+chaperone-mediated autophagy	regulation of mRNA splicing, via spliceosome	0	0
+chaperone-mediated autophagy	response to steroid hormone	1	0.333333333333333
+chaperone-mediated autophagy	synaptic signaling via neuropeptide	0	0
+regulation of mRNA splicing, via spliceosome	response to steroid hormone	0	0
+regulation of mRNA splicing, via spliceosome	synaptic signaling via neuropeptide	0	0
+response to steroid hormone	synaptic signaling via neuropeptide	0	0

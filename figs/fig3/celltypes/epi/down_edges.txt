@@ -1,0 +1,11 @@
+GO_Term_A	GO_Term_B	Shared_Genes	Jaccard_Index
+chaperone-mediated protein folding	hydrogen peroxide catabolic process	0	0
+chaperone-mediated protein folding	miRNA transcription	0	0
+chaperone-mediated protein folding	regulation of monocyte differentiation	1	0.0555555555555556
+chaperone-mediated protein folding	response to muscle stretch	0	0
+hydrogen peroxide catabolic process	miRNA transcription	0	0
+hydrogen peroxide catabolic process	regulation of monocyte differentiation	0	0
+hydrogen peroxide catabolic process	response to muscle stretch	0	0
+miRNA transcription	regulation of monocyte differentiation	2	0.166666666666667
+miRNA transcription	response to muscle stretch	2	0.181818181818182
+regulation of monocyte differentiation	response to muscle stretch	1	0.0833333333333333

@@ -1,0 +1,7 @@
+GO_Term_A	GO_Term_B	Shared_Genes	Jaccard_Index
+aerobic electron transport chain	cellular oxidant detoxification	0	0
+aerobic electron transport chain	complement activation	0	0
+aerobic electron transport chain	positive regulation of inflammatory response	0	0
+cellular oxidant detoxification	complement activation	0	0
+cellular oxidant detoxification	positive regulation of inflammatory response	1	0.1
+complement activation	positive regulation of inflammatory response	4	0.266666666666667

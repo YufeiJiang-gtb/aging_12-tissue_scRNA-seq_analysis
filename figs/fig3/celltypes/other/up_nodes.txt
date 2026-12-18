@@ -1,0 +1,4 @@
+Description	Endothelial cell	Proliferating erythroid progenitor	Proliferating cell (Lung)	total_count
+regulation of endothelial cell development	2	0	0	2
+antigen processing and presentation of exogenous peptide antigen	0	4	0	4
+regulation of interleukin-13 production	0	0	1	1

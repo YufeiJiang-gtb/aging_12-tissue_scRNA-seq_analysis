@@ -1,0 +1,3 @@
+Description	Microglia	Oligodendrocyte	total_count
+regulation of mRNA processing	1	0	1
+unsaturated fatty acid biosynthetic process	0	1	1

@@ -1,0 +1,11 @@
+GO_Term_A	GO_Term_B	Shared_Genes	Jaccard_Index
+aromatic amino acid family catabolic process	iron-sulfur cluster assembly	0	0
+aromatic amino acid family catabolic process	lipid transport	0	0
+aromatic amino acid family catabolic process	organic hydroxy compound catabolic process	0	0
+aromatic amino acid family catabolic process	ribosome assembly	0	0
+iron-sulfur cluster assembly	lipid transport	0	0
+iron-sulfur cluster assembly	organic hydroxy compound catabolic process	0	0
+iron-sulfur cluster assembly	ribosome assembly	0	0
+lipid transport	organic hydroxy compound catabolic process	0	0
+lipid transport	ribosome assembly	0	0
+organic hydroxy compound catabolic process	ribosome assembly	0	0

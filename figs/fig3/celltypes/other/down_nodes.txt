@@ -1,0 +1,4 @@
+Description	Endothelial cell	Erythroid cell	Proliferating erythroid progenitor	total_count
+humoral immune response	12	1	4	17
+leukocyte aggregation	3	2	1	6
+defense response to bacterium	0	0	5	5

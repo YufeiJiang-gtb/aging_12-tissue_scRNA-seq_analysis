@@ -1,0 +1,6 @@
+Description	Fibroblast	Stromal cell	Hepatic stellate cell	Myofiber	total_count
+response to transforming growth factor beta	7	0	0	0	7
+glucose catabolic process	2	0	0	4	6
+regulation of receptor clustering	0	1	0	0	1
+amino acid biosynthetic process	0	0	2	0	2
+spliceosomal complex assembly	0	0	0	11	11
