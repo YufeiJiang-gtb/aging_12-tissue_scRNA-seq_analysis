@@ -1,0 +1,42 @@
+
+Read Sequence:APP (5646 nt)
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+Performing Scan: mmu-miR-455-3p vs APP
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+   Forward:	Score: 148.000000  Q:2 to 13  R:4101 to 4121 Align Len (11) (81.82%) (90.91%)
+
+   Query:    3' cacauauacGGGCACCUGACg 5'
+                         :|| ||||||| 
+   Ref:      5' gtggtgccaTCCCTGGACTGg 3'
+
+   Energy:  -20.430000 kCal/Mol
+
+Scores for this hit:
+>mmu-miR-455-3p	APP	148.00	-20.43	2 13	4101 4121	11	81.82%	90.91%
+
+Score for this Scan:
+Seq1,Seq2,Tot Score,Tot Energy,Max Score,Max Energy,Strand,Len1,Len2,Positions
+>>mmu-miR-455-3p	APP	148.00	-20.43	148.00	-20.43	114	21	5646	 4101
+Complete
+
+Read Sequence:HIF1an (5116 nt)
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+Performing Scan: mmu-miR-29a-3p vs HIF1an
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+   Forward:	Score: 154.000000  Q:2 to 16  R:3736 to 3759 Align Len (16) (81.25%) (81.25%)
+
+   Query:    3' auuggcuAAAGU--CUACCACGAu 5'
+                       | |||  ||||||||| 
+   Ref:      5' gtgaactTCTCAAGGATGGTGCTa 3'
+
+   Energy:  -20.490000 kCal/Mol
+
+Scores for this hit:
+>mmu-miR-29a-3p	HIF1an	154.00	-20.49	2 16	3736 3759	16	81.25%	81.25%
+
+Score for this Scan:
+Seq1,Seq2,Tot Score,Tot Energy,Max Score,Max Energy,Strand,Len1,Len2,Positions
+>>mmu-miR-29a-3p	HIF1an	154.00	-20.49	154.00	-20.49	160	22	5116	 3736
+Complete

@@ -1,0 +1,21 @@
+问过DeepSeek的说明可见2025.11.8实验记录
+
+从Emsembl获取基因组的序列和注释
+head -n 10 Mus_musculus.GRCm39.115.gtf
+head -n 100 Mus_musculus.GRCm39.dna.toplevel.fa
+
+#提取3utr的bed坐标，以小鼠为例
+awk '$3 == "three_prime_utr" {print $1"\t"$4-1"\t"$5"\t"$10"\t0\t"$7}' Mus_musculus.GRCm39.115.gtf | \
+  sed 's/transcript_id "\([^"]*\)".*/\1/' > 3utr_coords_mouse.bed
+#提取3utr序列
+bedtools getfasta -fi Mus_musculus.GRCm39.dna.toplevel.fa \
+                 -bed 3utr_coords_mouse.bed \
+                 -fo 3utr_mouse.fa \
+                 -name
+                 
+#targetscan，需格式转化，miRNA.txt不能自己输入制表符，可以打在excel里复制过来
+perl targetscan_70.pl 自己分析的miRNA/miRNA.txt 3utr_mouse.txt 自己分析的miRNA/targetscan_output_mouse.txt
+#miranda，需去除序列为空的基因
+miranda 自己分析的miRNA/miRNA.fa 3utr_mouse_clean.fa -en -20 -out 自己分析的miRNA/miranda_output_mouse.txt
+#RNAhybrid
+RNAhybrid -b 1 -e -25 -v 3 -u 3 -p 1 -m 100000 -s 3utr_human -q 自己分析的miRNA/miRNA.fa -t 3utr_mouse_clean.fa > 自己分析的miRNA/rnahybrid_output_mouse.txt

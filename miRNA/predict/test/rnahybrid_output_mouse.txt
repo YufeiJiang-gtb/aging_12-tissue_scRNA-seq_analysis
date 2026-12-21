@@ -1,0 +1,29 @@
+APP:1639:mmu-miR-144-3p:20:-20.8:0.995976:859:  A         AAA        A:   ACAUCGUUU   AUAUUGUG :   UGUAGUAGA   UAUGACAU :UCA                     
+PGC1A:1599:mmu-miR-149-5p:23:-23.2:0.991348:120:U  CA          AA       C: GG  GGUGGA   A  GAGCCAG : CC  UCACUU   U  CUCGGUC :C          CUG GC       U
+PGC1A:916:mmu-miR-149-5p:23:-26.9:0.404945:894:A    U  U   A           C: GGAG UG GGG   GGAGUUAGG : CCUC AC UCU   CCUCGGUCU :C       U   GUG          
+PGC1A:916:mmu-miR-149-5p:23:-26.9:0.404945:894:A    U  U   A           C: GGAG UG GGG   GGAGUUAGG : CCUC AC UCU   CCUCGGUCU :C       U   GUG          
+APP:1639:mmu-miR-149-5p:23:-27.4:0.558732:294:G     A     GCC   A A       U: GGGAG GAGGA   UGC G GAGCUGG : CCCUC CUUCU   GUG C CUCGGUC :      A                     U
+HIF1an:1599:mmu-miR-149-5p:23:-28.7:0.367427:1122: U    A  U  A           C:  GAGU GA GA AUGGGGUCAGA :  CUCA CU CU UGCCUCGGUCU :CC       U  G            
+HIF1an:1639:mmu-miR-149-5p:23:-25.8:0.800715:1043:       C  C UG         C:        AG C  GGAGUCAGA :        UC G  CCUCGGUCU :CCCUCACU  U UG          
+HIF1an:1639:mmu-miR-149-5p:23:-26.3:0.728741:249:A      U   G AA       U: GGGGUG  GA G  GAGCUGG : CCUCAC  CU U  CUCGGUC :C      UU  G GC       U
+APP:1639:mmu-miR-455-3p:21:-23.4:0.936504:936:U   G  G    CAU  C       G: GUG GU GUGC   CC UGGACUG : CAC UA UACG   GG ACCUGAC :    A            C       G
+HIF1an:1639:mmu-miR-455-3p:21:-24.5:0.811497:43:       C    CA       A:        GCCC  UGGACUG :        CGGG  ACCUGAC :CACAUAUA    C        G
+PGC1A:916:mmu-miR-29a-3p:22:-24.3:0.571845:435:G     U               C: AGCUG UUUC   UGGUGCUG : UUGGC AAAG   ACCACGAU :A     U    UCU         
+PGC1A:916:mmu-miR-29a-3p:22:-24.3:0.571845:435:G     U               C: AGCUG UUUC   UGGUGCUG : UUGGC AAAG   ACCACGAU :A     U    UCU         
+HIF1an:1639:mmu-miR-29a-3p:22:-24.8:0.728788:578:G    UC CAA           U: AACU  U   GGAUGGUGCUA : UUGG  A   UCUACCACGAU :A    CU AAG            
+PGC1A:916:mmu-miR-29c-3p:22:-24.3:0.511028:435:G     U               C: AGCUG UUUC   UGGUGCUG : UUGGC AAAG   ACCACGAU :A     U    UUU         
+PGC1A:916:mmu-miR-29c-3p:22:-24.3:0.511028:435:G     U               C: AGCUG UUUC   UGGUGCUG : UUGGC AAAG   ACCACGAU :A     U    UUU         
+HIF1an:1639:mmu-miR-29c-3p:22:-23.7:0.846575:573:A UG   AC  C   AG          U: A  UGA  UU UCA  GAUGGUGCUA : U  GCU  AA AGU  UUACCACGAU :A UG                        
+PGC1A:1639:mmu-miR-34a-5p:21:-21.9:0.994202:283: U      GAA GAU   A       U:  GCUAGU   A   GGA CACUGCU :  UGGUCG   U   UCU GUGACGG :GU      A                 U
+SIRT1:80:mmu-miR-34a-5p:21:-24.1:0.020132:51:A      GC           G: AAUCAG  AAGAUGCUGUU : UUGGUC  UUCUGUGACGG :G      GA           U
+SIRT1:398:mmu-miR-34a-5p:21:-22.7:0.498535:266:G    CU   A  U C        C: GACU  GGC UG G CACUGUCA : UUGG  UCG AU C GUGACGGU :G            U U         
+PARP2:103:mmu-miR-34a-5p:21:-22.3:0.099896:76:   A   AU    CUA        G:    CAG   GGA   UGCUGCCA :    GUC   UCU   GUGACGGU :GUUG   GAU               
+APP:1599:mmu-miR-34a-5p:21:-25.7:0.580183:1336: U   UUC              U:  GCC   CU GGAUGCUGCCA :  UGG   GA UCUGUGACGGU :GU   UC   U            
+APP:886:mmu-miR-34a-5p:21:-22.8:0.828171:849:  U  A    CA    C       G:   CC AGUU  GAGG CGCUGCU :   GG UCGA  UUCU GUGACGG :GUU                     U
+APP:931:mmu-miR-34a-5p:21:-22.8:0.844754:854:  U  A    CA    C       G:   CC AGUU  GAGG CGCUGCU :   GG UCGA  UUCU GUGACGG :GUU                     U
+APP:891:mmu-miR-34a-5p:21:-22.8:0.830101:854:  U  A    CA    C       G:   CC AGUU  GAGG CGCUGCU :   GG UCGA  UUCU GUGACGG :GUU                     U
+APP:888:mmu-miR-34a-5p:21:-22.8:0.828946:851:  U  A    CA    C       G:   CC AGUU  GAGG CGCUGCU :   GG UCGA  UUCU GUGACGG :GUU                     U
+APP:881:mmu-miR-34a-5p:21:-22.8:0.826219:844:  U  A    CA    C       G:   CC AGUU  GAGG CGCUGCU :   GG UCGA  UUCU GUGACGG :GUU                     U
+APP:687:mmu-miR-34a-5p:21:-22.8:0.729900:650:  U  A    CA    C       G:   CC AGUU  GAGG CGCUGCU :   GG UCGA  UUCU GUGACGG :GUU                     U
+HIF1an:1599:mmu-miR-34a-5p:21:-24.2:0.823847:947:A    GU AAC CC          U: CAGC  G   C  AGAUACUGCC : GUUG  C   G  UCUGUGACGG :     GU     AU          U
+HIF1an:1639:mmu-miR-34a-5p:21:-26.5:0.460568:326:G           C       G: GAUCAGC GAG CAUUGCU : UUGGUCG UUC GUGACGG :G       A   U       U
